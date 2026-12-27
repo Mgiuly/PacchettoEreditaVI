@@ -35,12 +35,12 @@ var DATI = {
   },
 
   valoreCatastale: {
-    fonte: 'Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10',
+    fonte: 'D.Lgs 141/2026 art. 309 c. 6 (già art. 34 c. 5 D.Lgs 346/1990); Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10',
     rivalutazioneFabbricati: 0.05, rivalutazioneTerreni: 0.25,
     moltiplicatori: {
       primaCasa: { etichetta: 'Abitazione con requisiti prima casa', m: 110 },
       AC:        { etichetta: 'Gruppo A (escluso A/10) e gruppo C (escluso C/1)', m: 120 },
-      B:         { etichetta: 'Gruppo B', m: 140, divergenza: 'La circolare 18/E riporta anche 176,40 come coefficiente finale (168 × 1,05): lettura non risolta, vedi FONTI.md §5.1' },
+      B:         { etichetta: 'Gruppo B', m: 168, nota: 'Moltiplicatore 120 maggiorato del 40% (D.L. 262/2006): coefficiente finale 176,40 (circolare 18/E)' },
       A10D:      { etichetta: 'A/10 e gruppo D', m: 60 },
       C1E:       { etichetta: 'C/1 e gruppo E', m: 40.8 },
       terreno:   { etichetta: 'Terreno non edificabile (reddito dominicale)', m: 90, terreno: true }

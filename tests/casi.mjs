@@ -82,7 +82,8 @@ is('catastale A', M.valoreCatastale(900, 'AC').valore, 113400);
 is('catastale prima casa', M.valoreCatastale(900, 'primaCasa').valore, 103950);
 is('catastale terreno RD 1.000', M.valoreCatastale(1000, 'terreno').valore, 112500);
 is('catastale C/1', M.valoreCatastale(1000, 'C1E').valore, 42840);
-is('catastale B (140, divergenza dichiarata)', [M.valoreCatastale(1000, 'B').valore, !!M.valoreCatastale(1000, 'B').divergenza], [147000, true]);
+// Gruppo B: 1.000 × 1,05 × 168 = 176.400 (coefficiente finale 176,40 della circolare 18/E)
+is('catastale B', M.valoreCatastale(1000, 'B').valore, 176400);
 // Ipotecaria e catastale
 is('ipocat prima casa', M.ipocatastali([{ primaCasa: true }]), { primaCasa: 1, baseProporzionale: 0, ipotecaria: 200, catastale: 200, totale: 400 });
 let ic = M.ipocatastali([{ valoreCatastale: 113400 }]); is('ipocat 113.400', [ic.ipotecaria, ic.catastale], [2268, 1134]);

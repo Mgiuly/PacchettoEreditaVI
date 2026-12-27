@@ -152,7 +152,7 @@ var Motore = (function () {
     var M = D.valoreCatastale.moltiplicatori[tipo], R = num(rendita);
     if (!M) return { errore: 'Tipologia non riconosciuta.' };
     var riv = M.terreno ? D.valoreCatastale.rivalutazioneTerreni : D.valoreCatastale.rivalutazioneFabbricati;
-    return { rendita: R, rivalutazione: riv, moltiplicatore: M.m, valore: euro(R * (1 + riv) * M.m), divergenza: M.divergenza || null };
+    return { rendita: R, rivalutazione: riv, moltiplicatore: M.m, valore: euro(R * (1 + riv) * M.m), nota: M.nota || null };
   }
 
   // Immobili con prima casa: 200 € fissi per ciascuna imposta e per immobile (pertinenza contata con la casa);

@@ -189,13 +189,13 @@ Decisioni di Marco: prospetto 2026 con avviso e aggiornamento all'uscita del dec
 |---|---|---|---|
 | Abitazione con requisiti «prima casa» | rendita +5% | 110 | 115,5 |
 | Gruppo A (escluso A/10) e gruppo C (escluso C/1) | rendita +5% | 120 | 126 |
-| Gruppo B | rendita +5% | 140 | 147 |
+| Gruppo B | rendita +5% | 168 | 176,40 |
 | A/10 e gruppo D | rendita +5% | 60 | 63 |
 | C/1 e gruppo E | rendita +5% | 40,8 | 42,84 |
 | Terreni non edificabili | reddito dominicale +25% | 90 | 112,5 |
 
-Fonte: [Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10](https://www.agenziaentrate.gov.it/portale/documents/20143/299195/Circolare+18+29052013_circolare+18e.pdf/1dbba825-b823-f5a9-45eb-9b5b48496d0f). La tabella finale riporta per il gruppo B «176,40» (cioè 1,05 × 168), mentre la tabella dei moltiplicatori, nella stessa pagina, indica B = 140. ⚠️ **Divergenza interna della circolare, non risolta.** La tabella dei moltiplicatori indica 140 per il gruppo B, mentre quella dei coefficienti finali indica 176,40. Sono due letture della rivalutazione del 40% del D.L. 262/2006: applicata al moltiplicatore base 100 dà 140 (coefficiente 147); applicata al moltiplicatore già rivalutato del 20% (120) dà 168 (coefficiente 176,40). La circolare le riporta entrambe. **Decisione richiesta a Marco.** Fino alla decisione il codice usa 140 con un segnalatore di divergenza visibile in pagina; il gruppo B (collegi, uffici pubblici) è comunque raro in un'eredità privata. Riscontri per abitazioni: [scheda «L'acquisto di una casa: le imposte»](https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte) (× 1,05 × 120) e [«L'acquisto con i benefici prima casa»](https://www.agenziaentrate.gov.it/portale/l-acquisto-con-i-benefici-prima-casa) (× 1,05 × 110). ✅
-Base normativa citata dalla circolare: art. 52, cc. 4–5, D.P.R. 131/1986; L. 662/1996 (rivalutazione 5% e 25%); D.L. 168/2004 (+20%); D.L. 262/2006 (gruppo B +40%). Per la successione il rinvio è all'art. 34, c. 5, D.Lgs 346/1990 (art. 103 D.Lgs 123/2025, numero da rileggere prima della S3). La utility lo presenta come valore minimo non accertabile, non come obbligo: il valore dichiarato resta una scelta del dichiarante.
+Fonte: [Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10](https://www.agenziaentrate.gov.it/portale/documents/20143/299195/Circolare+18+29052013_circolare+18e.pdf/1dbba825-b823-f5a9-45eb-9b5b48496d0f). La tabella finale riporta per il gruppo B «176,40» (cioè 1,05 × 168), mentre la tabella dei moltiplicatori, nella stessa pagina, indica B = 140. ✅ **Gruppo B: divergenza risolta (decisione di Marco, 27/12/2026): moltiplicatore 168, coefficiente finale 176,40.** Il valore 140 è il moltiplicatore base, usato anche ai fini IMU. Per successione e registro il coefficiente incorpora la maggiorazione del 20% (D.L. 168/2004), come per A/10 e C/1, e su questa si applica la rivalutazione del 40% del D.L. 262/2006: 120 × 1,4 = 168, che per 1,05 dà 176,40. È il coefficiente finale della circolare 18/E. Riscontri per abitazioni: [scheda «L'acquisto di una casa: le imposte»](https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte) (× 1,05 × 120) e [«L'acquisto con i benefici prima casa»](https://www.agenziaentrate.gov.it/portale/l-acquisto-con-i-benefici-prima-casa) (× 1,05 × 110). ✅
+Base normativa citata dalla circolare: art. 52, cc. 4–5, D.P.R. 131/1986; L. 662/1996 (rivalutazione 5% e 25%); D.L. 168/2004 (+20%); D.L. 262/2006 (gruppo B +40%). Per la successione il rinvio è all'art. 34, c. 5, D.Lgs 346/1990 (dal 2027 art. 309 c. 6 D.Lgs 141/2026, vedi §7). La utility lo presenta come valore minimo non accertabile, non come obbligo: il valore dichiarato resta una scelta del dichiarante.
 
 ### 5.2 Donazioni già ricevute
 
@@ -229,3 +229,10 @@ Nella utility la voce diventa «coniuge o parte dell'unione civile». ✅ Il con
 3. **Art. 582 c.c.** Se l'art. 571, applicato al terzo residuo, dà agli ascendenti meno di 1/4 dell'eredità, gli ascendenti ricevono 1/4 e i fratelli si dividono il restante 1/12 (unilaterali a metà).
 4. **Usufrutto a termine.** Rendita posticipata: valore attuale di n annualità al 2,5%, senza superare il valore dell'usufrutto vitalizio se si indica l'età. Il limite di 30 anni per l'usufrutto a favore di persona giuridica (art. 979 c.c.) non è stato letto e resta fuori ambito.
 5. **Età oltre 99 anni.** Il prospetto ufficiale si ferma a 99: il motore non calcola e lo segnala.
+
+---
+
+## 7. Citazioni verificate durante la sosta S3 (27/12/2026)
+
+- **Voltura catastale (1%):** art. 79 D.Lgs 123/2025 (già art. 10 D.Lgs 347/1990), [Normattiva, vigente al 01/01/2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123:1~art79!vig=2027-01-01). ✅
+- **Valore catastale in successione:** dal 1/1/2027 è all'**art. 309, c. 6, D.Lgs 5 agosto 2026, n. 141** (Testo unico adempimenti e accertamento), che riprende l'art. 34, c. 5, D.Lgs 346/1990 ([Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-08-05;141:1~art309!vig=)). Il testo elenca i moltiplicatori sulla rendita rivalutata: terreni 90; **gruppo B 168**; C/1 ed E 40,80; A/10 e D 60; prima casa 110; altre abitazioni e categorie 120. ✅ **Il moltiplicatore 168 per il gruppo B è confermato dal testo di legge**, oltre che dalla circolare 18/E. Il c. 7 rinvia, per nuda proprietà e diritti reali di godimento, alle regole di valutazione del D.Lgs 123/2025. Correzione al §5.1: l'ipotesi «art. 103 D.Lgs 123/2025» è errata, l'articolo corretto è quello citato qui.
