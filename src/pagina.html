@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}</script>
+<title>Eredità e nuda proprietà — usufrutto, quote, imposte | Giuliato&amp;Battistin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/*STILE-BASE*/
+/*STILE*/
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Vai al calcolo</a>
+<div class="container">
+<header class="page-head">
+  <p class="brand">Giuliato&amp;Battistin · Utility</p>
+  <h1>Eredità e nuda proprietà</h1>
+  <p class="subtitle">Valore fiscale di usufrutto e nuda proprietà, quote ereditarie secondo il Codice civile e stima delle imposte di successione. Tutto si calcola nel tuo browser: nessun dato viene trasmesso.</p>
+</header>
+
+<p class="note"><strong>Calcolo indicativo, non parere legale né fiscale.</strong> Per la successione, la divisione o un atto sulla nuda proprietà serve un professionista (notaio). La dichiarazione di successione è un adempimento separato: l’imposta si autoliquida lì. Fonti e date di verifica sono indicate sotto ogni dato.</p>
+
+<div class="tabs" role="tablist" aria-label="Moduli">
+  <button type="button" class="tab" role="tab" id="t-usu" aria-controls="p-usu" aria-selected="true">Usufrutto e nuda proprietà</button>
+  <button type="button" class="tab" role="tab" id="t-quo" aria-controls="p-quo" aria-selected="false" tabindex="-1">Quote ereditarie</button>
+  <button type="button" class="tab" role="tab" id="t-imp" aria-controls="p-imp" aria-selected="false" tabindex="-1">Imposte di successione</button>
+</div>
+
+<main id="app" tabindex="-1">
+<!-- ============ 1. USUFRUTTO ============ -->
+<section id="p-usu" role="tabpanel" aria-labelledby="t-usu">
+<form id="f-usu" novalidate>
+  <fieldset>
+    <legend>Immobile e usufruttuario</legend>
+    <div class="field">
+      <label for="u-val">Valore della piena proprietà (euro)</label>
+      <input type="number" id="u-val" min="0" step="1000" inputmode="decimal" placeholder="Es. 300000">
+      <span class="hint">Valore di mercato o valore catastale, secondo lo scopo: è un tuo dato.</span>
+    </div>
+    <div class="field">
+      <span class="choices-label" id="l-utipo">Tipo di usufrutto</span>
+      <div class="choices" role="radiogroup" aria-labelledby="l-utipo">
+        <label class="choice"><input type="radio" name="u-tipo" value="vit" checked> Vitalizio (dura quanto la vita dell’usufruttuario)</label>
+        <label class="choice"><input type="radio" name="u-tipo" value="ter"> A termine (durata in anni)</label>
+      </div>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Età e durata</legend>
+    <div class="field">
+      <label for="u-eta">Età dell’usufruttuario (anni compiuti)</label>
+      <input type="number" id="u-eta" min="0" max="99" step="1" inputmode="numeric" placeholder="Es. 65">
+      <span class="hint" id="h-ueta">Il prospetto ufficiale copre 0–99 anni.</span>
+    </div>
+    <div class="field" id="w-uanni" hidden>
+      <label for="u-anni">Durata (anni interi)</label>
+      <input type="number" id="u-anni" min="1" step="1" inputmode="numeric" placeholder="Es. 10">
+      <span class="hint">Con l’età indicata, il valore non supera quello dell’usufrutto vitalizio (art. 50 c. 4 D.Lgs 123/2025, già art. 46 D.P.R. 131/1986). Senza età, il limite non si applica.</span>
+    </div>
+    <span class="src-line" id="src-usu"></span>
+  </fieldset>
+  <p class="form-error" id="e-usu" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Calcola il valore</button>
+</form>
+<section class="results" id="r-usu" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+
+<!-- ============ 2. QUOTE ============ -->
+<section id="p-quo" role="tabpanel" aria-labelledby="t-quo" hidden>
+<form id="f-quo" novalidate>
+  <fieldset class="sub-tabs wide">
+    <legend>Che cosa vuoi calcolare</legend>
+    <div class="choices" role="radiogroup" aria-label="Tipo di calcolo">
+      <label class="choice"><input type="radio" name="q-modo" value="ris" checked> Riserva e disponibile: c’è un testamento o ci sono donazioni (artt. 536–556 c.c.)</label>
+      <label class="choice"><input type="radio" name="q-modo" value="st"> Senza testamento: successione legittima (artt. 565–586 c.c.)</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Chi resta</legend>
+    <label class="choice"><input type="checkbox" id="q-con" checked> Coniuge o parte dell’unione civile</label>
+    <span class="hint">L’unione civile è equiparata (L. 76/2016, art. 1 cc. 20–21). Il convivente di fatto non è erede per legge. Coniuge separato con addebito: solo un eventuale assegno (art. 548 c.c.), non calcolato.</span>
+    <div class="field" style="margin-top:16px">
+      <label for="q-fig">Numero di figli (adottivi compresi)</label>
+      <input type="number" id="q-fig" min="0" step="1" inputmode="numeric" value="2">
+      <span class="hint">Se un figlio è premorto, i suoi discendenti prendono il suo posto: contalo come un figlio (art. 536 c.c.). La ripartizione tra i discendenti non è calcolata.</span>
+    </div>
+    <div id="w-ris-asc"><label class="choice"><input type="checkbox" id="q-asc"> Ascendenti in vita (genitori, nonni)</label><span class="hint">Riservatari solo se non ci sono figli (artt. 538, 544 c.c.). I fratelli non sono legittimari.</span></div>
+    <div id="w-st" hidden>
+      <div class="grid2" style="margin-top:16px">
+        <div class="field"><label for="q-gen">Genitori in vita</label><select id="q-gen"><option value="0">Nessuno</option><option value="1">Uno</option><option value="2">Entrambi</option></select></div>
+        <div class="field"><label for="q-ger">Fratelli e sorelle germani</label><input type="number" id="q-ger" min="0" step="1" inputmode="numeric" value="0"><span class="hint">Stessi due genitori.</span></div>
+        <div class="field"><label for="q-uni">Fratelli e sorelle unilaterali</label><input type="number" id="q-uni" min="0" step="1" inputmode="numeric" value="0"><span class="hint">Un solo genitore in comune: metà quota (art. 570).</span></div>
+      </div>
+      <label class="choice" id="w-altriasc"><input type="checkbox" id="q-altriasc"> Altri ascendenti (nonni), senza genitori in vita</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Patrimonio</legend>
+    <div class="field"><label for="q-rel">Beni del defunto alla morte (euro)</label><input type="number" id="q-rel" min="0" step="1000" inputmode="decimal" placeholder="Es. 400000"></div>
+    <div class="field"><label for="q-deb">Debiti (euro)</label><input type="number" id="q-deb" min="0" step="100" inputmode="decimal" placeholder="0"></div>
+    <div class="field" id="w-don"><label for="q-don">Donazioni fatte in vita (euro)</label><input type="number" id="q-don" min="0" step="1000" inputmode="decimal" placeholder="0"><span class="hint">Riunite fittiziamente per calcolare la disponibile (art. 556 c.c.); il loro valore segue gli artt. 747–750 c.c. ed è un tuo dato. Non incidono sull’imposta di successione (vedi modulo Imposte).</span></div>
+    <div class="box" id="w-abit">
+      <label class="choice"><input type="checkbox" id="q-abit"> Valorizza il diritto di abitazione del coniuge sulla casa familiare</label>
+      <div class="grid2" id="w-abit-f" hidden>
+        <div class="field"><label for="q-casa">Valore della casa (o della quota del defunto)</label><input type="number" id="q-casa" min="0" step="1000" inputmode="decimal"></div>
+        <div class="field"><label for="q-etac">Età del coniuge</label><input type="number" id="q-etac" min="0" max="99" step="1" inputmode="numeric"></div>
+      </div>
+      <span class="hint">Art. 540 c. 2 c.c.: grava sulla disponibile, poi sulla riserva del coniuge e dei figli. Valore come l’usufrutto (art. 51 D.Lgs 123/2025, già art. 48 D.P.R. 131/1986).</span>
+    </div>
+  </fieldset>
+  <p class="form-error" id="e-quo" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Calcola le quote</button>
+</form>
+<section class="results" id="r-quo" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+
+<!-- ============ 3. IMPOSTE ============ -->
+<section id="p-imp" role="tabpanel" aria-labelledby="t-imp" hidden>
+<form id="f-imp" novalidate>
+  <fieldset class="wide">
+    <legend>Beneficiari e valore della quota di ciascuno</legend>
+    <div class="rows" id="i-ben"></div>
+    <div class="actions"><button type="button" class="btn btn-ghost" id="i-addben">Aggiungi beneficiario</button></div>
+    <span class="src-line" id="src-imp"></span>
+  </fieldset>
+  <fieldset class="wide">
+    <legend>Immobili ereditati (imposte ipotecaria e catastale)</legend>
+    <div class="rows" id="i-imm"></div>
+    <div class="actions"><button type="button" class="btn btn-ghost" id="i-addimm">Aggiungi immobile</button></div>
+    <span class="src-line" id="src-cat"></span>
+  </fieldset>
+  <p class="form-error" id="e-imp" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Stima le imposte</button>
+</form>
+<section class="results" id="r-imp" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+</main>
+</div>
+
+<script>
+/*DATI*/
+/*MOTORE*/
+/*UI*/
+</script>
+</body>
+</html>

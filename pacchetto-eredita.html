@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}</script>
+<title>Eredità e nuda proprietà — usufrutto, quote, imposte | Giuliato&amp;Battistin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#2C3E50;--deep:#0D1F31;--line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.34);
+  --text:rgba(255,255,255,.88);--muted:rgba(255,255,255,.72);--white:#fff;
+  --teal:#0F766E;--teal-hover:#115E59;--mint:#32D296;--red:#E74C3C;--red-text:#FF9B8F;--amber:#B45309;
+  --sheet:#fff;--sheet-text:#2C3E50;--sheet-muted:#56677A;--sheet-line:#DCE1E6;--sheet-soft:#F4F6F8;
+  --font-display:'Montserrat','Helvetica Neue',Arial,sans-serif;--font-body:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;
+  --radius-panel:16px;--radius-field:10px;--radius-pill:9999px;
+  --shadow-panel:0 18px 40px -18px rgba(0,0,0,.55);--shadow-focus:0 0 0 3px rgba(50,210,150,.35);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{font-family:var(--font-body);font-size:15px;line-height:1.6;margin:0;padding:var(--space-5) var(--space-2) 96px;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+::selection{background:var(--mint);color:var(--deep)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+[hidden]{display:none!important}
+.container{max-width:960px;margin:0 auto}
+html.embedded body{padding-top:var(--space-2);padding-bottom:var(--space-4)}
+html.embedded .page-head .brand,html.embedded .page-head h1{display:none}
+html.embedded .page-head{margin-bottom:var(--space-3)}
+.page-head{text-align:center;margin-bottom:var(--space-4)}
+.page-head .brand{font-family:var(--font-display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 var(--space-2)}
+.page-head h1{font-family:var(--font-display);font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--white);margin:0;text-wrap:balance}
+.page-head .subtitle{margin:var(--space-2) auto 0;max-width:62ch;color:var(--muted)}
+.note{margin:0 0 var(--space-4);padding:var(--space-2) var(--space-3);background:rgba(250,145,90,.1);border:1px solid rgba(250,145,90,.4);border-radius:var(--radius-field);font-size:13.5px;line-height:1.6}
+.note strong{color:var(--white)}
+form{background:var(--deep);border:1px solid var(--line);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);padding:var(--space-5);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));column-gap:var(--space-5);row-gap:var(--space-5);align-items:start}
+@media (max-width:640px){form{padding:var(--space-3)}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset.wide{grid-column:1/-1}
+legend{float:left;width:100%;padding:0 0 var(--space-2);margin:0 0 var(--space-3);border-bottom:1px solid var(--line);font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.3;color:var(--white)}
+legend+*{clear:both}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:var(--space-2)}
+.field+.field{margin-top:var(--space-2)}
+.grid2 .field+.field{margin-top:0}
+.field>label,.choices-label{display:block;margin-bottom:6px;font-weight:600;font-size:13.5px}
+.field input[type=number],.field select{width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:var(--radius-field);font:inherit;font-size:16px;color:var(--white);background:var(--bg);font-variant-numeric:tabular-nums;transition:border-color .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+.field select option,.field select optgroup{color:#1B2733;background:#fff}
+.field input:hover,.field select:hover{border-color:rgba(255,255,255,.55)}
+.field input:focus,.field select:focus{border-color:var(--mint);outline:none;box-shadow:var(--shadow-focus)}
+[aria-invalid=true]{border-color:var(--red)!important}
+.hint{font-size:12.5px;color:var(--muted);margin:5px 0 0;display:block;line-height:1.5}
+.warn{font-size:12.5px;color:#FFD3B5;margin:6px 0 0;display:block;line-height:1.5}
+.choices{display:grid;gap:2px}
+.choices.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));column-gap:var(--space-3)}
+.choice{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 4px;font-size:14px;cursor:pointer;line-height:1.4}
+.choice input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--mint);cursor:pointer}
+.box{margin-top:var(--space-2);padding:var(--space-2);background:rgba(255,255,255,.05);border-radius:var(--radius-field)}
+details.box summary{cursor:pointer;font-weight:600;font-size:14px;min-height:44px;display:flex;align-items:center}
+.tri{margin-top:var(--space-2);font-size:13.5px}
+.tri .src{padding:var(--space-1) 0;border-top:1px solid var(--line)}
+.tri .src b{color:var(--white)}
+.form-error{grid-column:1/-1;margin:0;text-align:center;color:var(--red-text);font-weight:600;font-size:14px}
+.btn{font-family:var(--font-display);color:#fff;display:inline-flex;justify-content:center;align-items:center;padding:16px 32px;min-height:48px;border:1px solid transparent;border-radius:var(--radius-pill);font-size:15px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background-color .2s var(--ease-out),transform .2s var(--ease-out)}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
+.btn-primary{background:var(--teal)}.btn-primary:hover{background:var(--teal-hover)}
+#btn-calc{grid-column:1/-1;justify-self:center;width:min(100%,380px);text-transform:uppercase}
+.results{margin-top:var(--space-5);background:var(--sheet);color:var(--sheet-muted);padding:var(--space-5);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);scroll-margin-top:var(--space-3)}
+@media (max-width:640px){.results{padding:var(--space-3)}}
+.results:focus{outline:none}
+.results.reveal{animation:reveal .5s var(--ease-out)}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.results.reveal{animation:none}.btn{transition:none}.btn:hover{transform:none}}
+.results h2{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--sheet-text);margin:0 0 var(--space-2);padding-top:var(--space-4);border-top:1px solid var(--sheet-line)}
+.results h2:first-child{padding-top:0;border-top:0}
+.kicker{margin:0;font-family:var(--font-display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.big{display:block;margin:6px 0 var(--space-1);font-family:var(--font-display);font-size:clamp(26px,5vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--sheet-text);font-variant-numeric:tabular-nums}
+.sheet-note{margin:0 0 var(--space-2);font-size:14px;overflow-wrap:anywhere}
+.results,.container{min-width:0;max-width:100%}
+.pill{display:inline-block;padding:2px 10px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700}
+.pill.ok{background:#DCFCE7;color:#14532D}.pill.ko{background:#FEE2E2;color:#7F1D1D}.pill.mid{background:#FEF3C7;color:#78350F}
+.tbl-wrap{overflow-x:auto;margin:0 0 var(--space-2)}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--sheet-line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:var(--font-display);font-size:12.5px;letter-spacing:.04em;color:var(--sheet-text);background:var(--sheet-soft)}
+tr.strong td{font-weight:700;color:var(--sheet-text)}
+td small{display:block;color:var(--sheet-muted);font-weight:400}
+.bars{display:grid;gap:var(--space-1);margin:var(--space-2) 0}
+.bar{display:grid;grid-template-columns:150px 1fr auto;gap:var(--space-1);align-items:center;font-size:13.5px}
+.bar .track{display:block;height:14px;background:var(--sheet-soft);border-radius:var(--radius-pill);overflow:hidden}
+.bar .fill{display:block;height:100%;background:var(--teal);border-radius:var(--radius-pill)}
+.bar.v .fill{background:var(--sheet-text)}.bar.c .fill{background:#32D296}
+@media (max-width:520px){.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}}
+.list{margin:0;padding-left:20px;font-size:13.5px;overflow-wrap:anywhere}.list li+li{margin-top:6px}
+.results :focus-visible{outline-color:var(--teal)}
+
+/* Regole specifiche del Pacchetto eredità (in coda al foglio di stile comune copiato da 02-vendere-o-affittare). */
+.tabs{display:flex;flex-wrap:wrap;gap:var(--space-1);justify-content:center;margin:0 0 var(--space-4)}
+.tab{font-family:var(--font-display);font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--text);background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius-pill);padding:10px 20px;min-height:44px;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out);touch-action:manipulation}
+.tab:hover{border-color:rgba(255,255,255,.6)}
+.tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.sub-tabs{grid-column:1/-1}
+.sub-tabs .choices{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));column-gap:var(--space-3)}
+.src-line{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+.avviso{margin:0 0 var(--space-3);padding:var(--space-2) var(--space-3);background:#FEF3C7;color:#78350F;border-radius:var(--radius-field);font-size:13.5px;line-height:1.6}
+.avviso strong{color:#78350F}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--space-2);margin:0 0 var(--space-3)}
+.split>div{background:var(--sheet-soft);border-radius:var(--radius-field);padding:var(--space-2) var(--space-3)}
+.split .big{font-size:clamp(22px,4vw,32px)}
+.rows{display:grid;gap:var(--space-2)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:var(--space-2);padding:var(--space-2);background:rgba(255,255,255,.05);border-radius:var(--radius-field);align-items:end}
+.row .field+.field{margin-top:0}
+.row .choice{min-height:44px}
+.field input[type=text]{width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:var(--radius-field);font:inherit;font-size:16px;color:var(--white);background:var(--bg);transition:border-color .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+.field input[type=text]:focus{border-color:var(--mint);outline:none;box-shadow:var(--shadow-focus)}
+.btn-ghost{background:transparent;border-color:var(--line-strong);padding:10px 20px;min-height:44px;font-size:14px}
+.btn-ghost:hover{border-color:var(--mint)}
+.btn-x{background:transparent;border:1px solid var(--line-strong);color:var(--text);border-radius:var(--radius-pill);min-height:44px;padding:0 16px;font:600 13px var(--font-display);cursor:pointer}
+.btn-x:hover{border-color:var(--red-text);color:var(--red-text)}
+.actions{display:flex;justify-content:center;margin-top:var(--space-3)}
+.print-only{display:none}
+.results a{color:var(--teal);text-underline-offset:3px}
+.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.skip{position:absolute;left:var(--space-2);top:-60px;padding:var(--space-1) var(--space-2);background:var(--mint);color:var(--deep);font-weight:700;border-radius:var(--radius-field);z-index:10}
+.skip:focus{top:var(--space-2)}
+@media print{
+  @page{margin:14mm}
+  html{color-scheme:light;background:#fff}
+  body{background:#fff;color:#1B2733;padding:0;font-size:10pt;line-height:1.45}
+  .page-head .brand,.page-head h1{display:block!important}
+  .page-head h1{color:#1B2733;font-size:20pt}.page-head .brand,.page-head .subtitle{color:#56677A}
+  .tabs,form,.actions,.no-print,.skip{display:none!important}
+  .note{background:#fff;border-color:#DCE1E6;color:#1B2733}.note strong{color:#1B2733}
+  .results{box-shadow:none;padding:16px 0 0;margin-top:0;animation:none}
+  .print-only{display:block}
+  .results h2{break-after:avoid}.results h2,.split,table,.avviso{break-inside:avoid}
+  .avviso,.pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table{font-size:9.5pt}th,td{padding:6px 8px}
+}
+.btn-calc{grid-column:1/-1;justify-self:center;width:min(100%,420px);text-transform:uppercase;text-align:center}
+td:not(:first-child){white-space:nowrap}
+@media (max-width:560px){
+  table.resp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.resp tr{display:block;padding:8px 0;border-bottom:1px solid var(--sheet-line)}
+  table.resp td{display:flex;justify-content:space-between;gap:16px;border:0;padding:4px 0;text-align:right}
+  table.resp td:first-child{display:block;text-align:left;font-weight:600;color:var(--sheet-text)}
+  table.resp td:not(:first-child)::before{content:attr(data-label);color:var(--sheet-muted);font-weight:400;text-align:left}
+}
+@media (max-width:560px){table.resp td small{display:block;font-weight:400}th,td{padding:10px 6px}}
+.container{max-width:960px}
+.results.reveal{animation-duration:.3s}
+.print-only.sheet-note{margin-top:var(--space-3)}
+@media (prefers-reduced-motion:reduce){.tab{transition:none}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Vai al calcolo</a>
+<div class="container">
+<header class="page-head">
+  <p class="brand">Giuliato&amp;Battistin · Utility</p>
+  <h1>Eredità e nuda proprietà</h1>
+  <p class="subtitle">Valore fiscale di usufrutto e nuda proprietà, quote ereditarie secondo il Codice civile e stima delle imposte di successione. Tutto si calcola nel tuo browser: nessun dato viene trasmesso.</p>
+</header>
+
+<p class="note"><strong>Calcolo indicativo, non parere legale né fiscale.</strong> Per la successione, la divisione o un atto sulla nuda proprietà serve un professionista (notaio). La dichiarazione di successione è un adempimento separato: l’imposta si autoliquida lì. Fonti e date di verifica sono indicate sotto ogni dato.</p>
+
+<div class="tabs" role="tablist" aria-label="Moduli">
+  <button type="button" class="tab" role="tab" id="t-usu" aria-controls="p-usu" aria-selected="true">Usufrutto e nuda proprietà</button>
+  <button type="button" class="tab" role="tab" id="t-quo" aria-controls="p-quo" aria-selected="false" tabindex="-1">Quote ereditarie</button>
+  <button type="button" class="tab" role="tab" id="t-imp" aria-controls="p-imp" aria-selected="false" tabindex="-1">Imposte di successione</button>
+</div>
+
+<main id="app" tabindex="-1">
+<!-- ============ 1. USUFRUTTO ============ -->
+<section id="p-usu" role="tabpanel" aria-labelledby="t-usu">
+<form id="f-usu" novalidate>
+  <fieldset>
+    <legend>Immobile e usufruttuario</legend>
+    <div class="field">
+      <label for="u-val">Valore della piena proprietà (euro)</label>
+      <input type="number" id="u-val" min="0" step="1000" inputmode="decimal" placeholder="Es. 300000">
+      <span class="hint">Valore di mercato o valore catastale, secondo lo scopo: è un tuo dato.</span>
+    </div>
+    <div class="field">
+      <span class="choices-label" id="l-utipo">Tipo di usufrutto</span>
+      <div class="choices" role="radiogroup" aria-labelledby="l-utipo">
+        <label class="choice"><input type="radio" name="u-tipo" value="vit" checked> Vitalizio (dura quanto la vita dell’usufruttuario)</label>
+        <label class="choice"><input type="radio" name="u-tipo" value="ter"> A termine (durata in anni)</label>
+      </div>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Età e durata</legend>
+    <div class="field">
+      <label for="u-eta">Età dell’usufruttuario (anni compiuti)</label>
+      <input type="number" id="u-eta" min="0" max="99" step="1" inputmode="numeric" placeholder="Es. 65">
+      <span class="hint" id="h-ueta">Il prospetto ufficiale copre 0–99 anni.</span>
+    </div>
+    <div class="field" id="w-uanni" hidden>
+      <label for="u-anni">Durata (anni interi)</label>
+      <input type="number" id="u-anni" min="1" step="1" inputmode="numeric" placeholder="Es. 10">
+      <span class="hint">Con l’età indicata, il valore non supera quello dell’usufrutto vitalizio (art. 50 c. 4 D.Lgs 123/2025, già art. 46 D.P.R. 131/1986). Senza età, il limite non si applica.</span>
+    </div>
+    <span class="src-line" id="src-usu"></span>
+  </fieldset>
+  <p class="form-error" id="e-usu" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Calcola il valore</button>
+</form>
+<section class="results" id="r-usu" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+
+<!-- ============ 2. QUOTE ============ -->
+<section id="p-quo" role="tabpanel" aria-labelledby="t-quo" hidden>
+<form id="f-quo" novalidate>
+  <fieldset class="sub-tabs wide">
+    <legend>Che cosa vuoi calcolare</legend>
+    <div class="choices" role="radiogroup" aria-label="Tipo di calcolo">
+      <label class="choice"><input type="radio" name="q-modo" value="ris" checked> Riserva e disponibile: c’è un testamento o ci sono donazioni (artt. 536–556 c.c.)</label>
+      <label class="choice"><input type="radio" name="q-modo" value="st"> Senza testamento: successione legittima (artt. 565–586 c.c.)</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Chi resta</legend>
+    <label class="choice"><input type="checkbox" id="q-con" checked> Coniuge o parte dell’unione civile</label>
+    <span class="hint">L’unione civile è equiparata (L. 76/2016, art. 1 cc. 20–21). Il convivente di fatto non è erede per legge. Coniuge separato con addebito: solo un eventuale assegno (art. 548 c.c.), non calcolato.</span>
+    <div class="field" style="margin-top:16px">
+      <label for="q-fig">Numero di figli (adottivi compresi)</label>
+      <input type="number" id="q-fig" min="0" step="1" inputmode="numeric" value="2">
+      <span class="hint">Se un figlio è premorto, i suoi discendenti prendono il suo posto: contalo come un figlio (art. 536 c.c.). La ripartizione tra i discendenti non è calcolata.</span>
+    </div>
+    <div id="w-ris-asc"><label class="choice"><input type="checkbox" id="q-asc"> Ascendenti in vita (genitori, nonni)</label><span class="hint">Riservatari solo se non ci sono figli (artt. 538, 544 c.c.). I fratelli non sono legittimari.</span></div>
+    <div id="w-st" hidden>
+      <div class="grid2" style="margin-top:16px">
+        <div class="field"><label for="q-gen">Genitori in vita</label><select id="q-gen"><option value="0">Nessuno</option><option value="1">Uno</option><option value="2">Entrambi</option></select></div>
+        <div class="field"><label for="q-ger">Fratelli e sorelle germani</label><input type="number" id="q-ger" min="0" step="1" inputmode="numeric" value="0"><span class="hint">Stessi due genitori.</span></div>
+        <div class="field"><label for="q-uni">Fratelli e sorelle unilaterali</label><input type="number" id="q-uni" min="0" step="1" inputmode="numeric" value="0"><span class="hint">Un solo genitore in comune: metà quota (art. 570).</span></div>
+      </div>
+      <label class="choice" id="w-altriasc"><input type="checkbox" id="q-altriasc"> Altri ascendenti (nonni), senza genitori in vita</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Patrimonio</legend>
+    <div class="field"><label for="q-rel">Beni del defunto alla morte (euro)</label><input type="number" id="q-rel" min="0" step="1000" inputmode="decimal" placeholder="Es. 400000"></div>
+    <div class="field"><label for="q-deb">Debiti (euro)</label><input type="number" id="q-deb" min="0" step="100" inputmode="decimal" placeholder="0"></div>
+    <div class="field" id="w-don"><label for="q-don">Donazioni fatte in vita (euro)</label><input type="number" id="q-don" min="0" step="1000" inputmode="decimal" placeholder="0"><span class="hint">Riunite fittiziamente per calcolare la disponibile (art. 556 c.c.); il loro valore segue gli artt. 747–750 c.c. ed è un tuo dato. Non incidono sull’imposta di successione (vedi modulo Imposte).</span></div>
+    <div class="box" id="w-abit">
+      <label class="choice"><input type="checkbox" id="q-abit"> Valorizza il diritto di abitazione del coniuge sulla casa familiare</label>
+      <div class="grid2" id="w-abit-f" hidden>
+        <div class="field"><label for="q-casa">Valore della casa (o della quota del defunto)</label><input type="number" id="q-casa" min="0" step="1000" inputmode="decimal"></div>
+        <div class="field"><label for="q-etac">Età del coniuge</label><input type="number" id="q-etac" min="0" max="99" step="1" inputmode="numeric"></div>
+      </div>
+      <span class="hint">Art. 540 c. 2 c.c.: grava sulla disponibile, poi sulla riserva del coniuge e dei figli. Valore come l’usufrutto (art. 51 D.Lgs 123/2025, già art. 48 D.P.R. 131/1986).</span>
+    </div>
+  </fieldset>
+  <p class="form-error" id="e-quo" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Calcola le quote</button>
+</form>
+<section class="results" id="r-quo" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+
+<!-- ============ 3. IMPOSTE ============ -->
+<section id="p-imp" role="tabpanel" aria-labelledby="t-imp" hidden>
+<form id="f-imp" novalidate>
+  <fieldset class="wide">
+    <legend>Beneficiari e valore della quota di ciascuno</legend>
+    <div class="rows" id="i-ben"></div>
+    <div class="actions"><button type="button" class="btn btn-ghost" id="i-addben">Aggiungi beneficiario</button></div>
+    <span class="src-line" id="src-imp"></span>
+  </fieldset>
+  <fieldset class="wide">
+    <legend>Immobili ereditati (imposte ipotecaria e catastale)</legend>
+    <div class="rows" id="i-imm"></div>
+    <div class="actions"><button type="button" class="btn btn-ghost" id="i-addimm">Aggiungi immobile</button></div>
+    <span class="src-line" id="src-cat"></span>
+  </fieldset>
+  <p class="form-error" id="e-imp" role="alert" hidden></p>
+  <button type="submit" class="btn btn-primary btn-calc">Stima le imposte</button>
+</form>
+<section class="results" id="r-imp" tabindex="-1" hidden aria-live="polite"></section>
+</section>
+</main>
+</div>
+
+<script>
+/* Blocco dati — Progetto 4 «Pacchetto eredità e nuda proprietà».
+   Ogni valore porta fonte e data di verifica; il dettaglio e gli URL sono in FONTI.md. */
+var DATI = {
+  verificatoIl: '27/12/2026',
+
+  usufrutto: {
+    validita: 'Atti, successioni e donazioni dal 1/1/2025 al 31/12/2026',
+    avviso: 'Dal 1/1/2027 il tasso legale è 3,40% (DM MEF 14/12/2026): il nuovo prospetto dei coefficienti non è ancora pubblicato in Gazzetta Ufficiale al 27/12/2026. I valori qui sotto valgono fino al 31/12/2026 e saranno aggiornati all’uscita del decreto.',
+    tassoLegale: 0.016,          // DM MEF 10/12/2025, GU n. 289 del 13/12/2025
+    saggioMinimo: 0.025,         // D.Lgs 123/2025 art. 102 c. 3 e art. 50 (già art. 46 c. 5-ter D.P.R. 131/1986; art. 17 c. 1-ter D.Lgs 346/1990)
+    fonte: 'Allegato 1 D.Lgs 139/2024 (GU n. 231 del 2/10/2024), richiamato dal DM MEF 24/12/2025 (GU n. 302 del 31/12/2025) per il 2026; stesso prospetto in D.Lgs 123/2025, Allegato 4',
+    // [età minima, età massima, coefficiente]
+    coefficienti: [
+      [0, 20, 38], [21, 30, 36], [31, 40, 34], [41, 45, 32], [46, 50, 30], [51, 53, 28],
+      [54, 56, 26], [57, 60, 24], [61, 63, 22], [64, 66, 20], [67, 69, 18], [70, 72, 16],
+      [73, 75, 14], [76, 78, 12], [79, 82, 10], [83, 86, 8], [87, 92, 6], [93, 99, 4]
+    ]
+  },
+
+  imposta: {
+    fonte: 'D.Lgs 123/2025 art. 93 (già art. 7 D.Lgs 346/1990, come sostituito dal D.Lgs 139/2024)',
+    categorie: {
+      coniuge:   { etichetta: 'Coniuge o parte dell’unione civile', aliquota: 0.04, franchigia: 1000000 },
+      linearetta:{ etichetta: 'Figli, discendenti, genitori, ascendenti', aliquota: 0.04, franchigia: 1000000 },
+      fratelli:  { etichetta: 'Fratelli e sorelle', aliquota: 0.06, franchigia: 100000 },
+      parenti:   { etichetta: 'Altri parenti fino al 4° grado, affini in linea retta, affini collaterali fino al 3° grado', aliquota: 0.06, franchigia: 0 },
+      altri:     { etichetta: 'Altri soggetti (compreso il convivente di fatto)', aliquota: 0.08, franchigia: 0 }
+    },
+    franchigiaDisabilita: 1500000   // art. 93 c. 2 — L. 104/1992 art. 3 c. 3
+  },
+
+  ipocatastali: {
+    fonte: 'D.Lgs 123/2025 Allegato 2, tariffa art. 1 e nota; art. 84 (già D.Lgs 347/1990)',
+    ipotecaria: 0.02, catastale: 0.01, minimo: 200, fissaPrimaCasa: 200
+  },
+
+  valoreCatastale: {
+    fonte: 'D.Lgs 141/2026 art. 309 c. 6 (già art. 34 c. 5 D.Lgs 346/1990); Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10',
+    rivalutazioneFabbricati: 0.05, rivalutazioneTerreni: 0.25,
+    moltiplicatori: {
+      primaCasa: { etichetta: 'Abitazione con requisiti prima casa', m: 110 },
+      AC:        { etichetta: 'Gruppo A (escluso A/10) e gruppo C (escluso C/1)', m: 120 },
+      B:         { etichetta: 'Gruppo B', m: 168, nota: 'Moltiplicatore 120 maggiorato del 40% (D.L. 262/2006): coefficiente finale 176,40 (circolare 18/E)' },
+      A10D:      { etichetta: 'A/10 e gruppo D', m: 60 },
+      C1E:       { etichetta: 'C/1 e gruppo E', m: 40.8 },
+      terreno:   { etichetta: 'Terreno non edificabile (reddito dominicale)', m: 90, terreno: true }
+    }
+  }
+};
+
+
+/* Motore di calcolo — funzioni pure, nessun accesso al DOM. Usa DATI (src/dati.js).
+   Le quote sono frazioni esatte {n, d}; gli importi in euro sono arrotondati solo alla fine. */
+var Motore = (function () {
+  var D = (typeof DATI !== 'undefined') ? DATI : require('./dati.js');
+  var euro = function (x) { return Math.round(x); };
+  var num = function (x) { x = Number(x); return isFinite(x) && x > 0 ? x : 0; };
+  var intero = function (x) { x = Math.floor(Number(x)); return isFinite(x) && x > 0 ? x : 0; };
+
+  // ---------- frazioni ----------
+  function mcd(a, b) { while (b) { var t = b; b = a % b; a = t; } return Math.abs(a) || 1; }
+  function F(n, d) { if (d === undefined) d = 1; if (d < 0) { n = -n; d = -d; } var g = mcd(n, d); return { n: n / g, d: d / g }; }
+  function piu(a, b) { return F(a.n * b.d + b.n * a.d, a.d * b.d); }
+  function meno(a, b) { return F(a.n * b.d - b.n * a.d, a.d * b.d); }
+  function per(a, b) { return F(a.n * b.n, a.d * b.d); }
+  function minore(a, b) { return a.n * b.d < b.n * a.d; }
+  function val(f) { return f.n / f.d; }
+  function testo(f) { return f.d === 1 ? String(f.n) : f.n + '/' + f.d; }
+
+  // ---------- 1. usufrutto e nuda proprietà ----------
+  function saggio() { return Math.max(D.usufrutto.tassoLegale, D.usufrutto.saggioMinimo); }
+
+  function coefficiente(eta) {
+    eta = Math.floor(Number(eta));
+    if (!isFinite(eta) || eta < 0) return null;
+    var C = D.usufrutto.coefficienti;
+    for (var i = 0; i < C.length; i++) if (eta >= C[i][0] && eta <= C[i][1]) return { coefficiente: C[i][2], fascia: C[i][0] + '–' + C[i][1] };
+    return null; // oltre 99 anni: il prospetto ufficiale non prevede fasce
+  }
+
+  function usufruttoVitalizio(valore, eta) {
+    var V = num(valore), c = coefficiente(eta);
+    if (!c) return { errore: 'Età fuori dal prospetto ufficiale (0–99 anni).' };
+    var i = saggio(), annualita = V * i;
+    var usufrutto = Math.min(V, annualita * c.coefficiente);
+    return { piena: V, saggio: i, annualita: annualita, coefficiente: c.coefficiente, fascia: c.fascia,
+             percentuale: usufrutto / (V || 1), usufrutto: euro(usufrutto), nuda: euro(V) - euro(usufrutto) };
+  }
+
+  // Usufrutto a termine: valore attuale di una rendita posticipata di n annualità al saggio fiscale;
+  // se l'età è indicata, non può superare il valore dell'usufrutto vitalizio (art. 50 c. 4 D.Lgs 123/2025).
+  function usufruttoTermine(valore, anni, eta) {
+    var V = num(valore), n = intero(anni), i = saggio();
+    if (!n) return { errore: 'Indicare la durata in anni interi.' };
+    var annualita = V * i, va = annualita * (1 - Math.pow(1 + i, -n)) / i, limite = null;
+    if (eta !== undefined && eta !== null && eta !== '') {
+      var vit = usufruttoVitalizio(V, eta);
+      if (vit.errore) return vit;
+      limite = vit.usufrutto;
+      if (va > limite) va = limite;
+    }
+    va = Math.min(va, V);
+    return { piena: V, saggio: i, anni: n, annualita: annualita, limiteVitalizio: limite,
+             usufrutto: euro(va), nuda: euro(V) - euro(va), percentuale: va / (V || 1) };
+  }
+
+  // ---------- 2a. riserva e disponibile (artt. 536–556 c.c.) ----------
+  function riserva(s, massa, abitazione) {
+    var coniuge = !!s.coniuge, figli = intero(s.figli), asc = !!s.ascendenti && figli === 0;
+    var q = { coniuge: F(0), figli: F(0), ascendenti: F(0) }, art;
+    if (figli > 0 && coniuge) { if (figli === 1) { q.coniuge = F(1, 3); q.figli = F(1, 3); } else { q.coniuge = F(1, 4); q.figli = F(1, 2); } art = 'art. 542 c.c.'; }
+    else if (figli > 0) { q.figli = figli === 1 ? F(1, 2) : F(2, 3); art = 'art. 537 c.c.'; }
+    else if (coniuge && asc) { q.coniuge = F(1, 2); q.ascendenti = F(1, 4); art = 'art. 544 c.c.'; }
+    else if (coniuge) { q.coniuge = F(1, 2); art = 'art. 540 c.c.'; }
+    else if (asc) { q.ascendenti = F(1, 3); art = 'art. 538 c.c.'; }
+    else art = 'nessun legittimario (art. 536 c.c.)';
+    var disp = meno(meno(meno(F(1), q.coniuge), q.figli), q.ascendenti);
+    var m = massa || {};
+    var asse = Math.max(0, num(m.relictum) - num(m.debiti) + num(m.donazioni)); // art. 556 c.c.
+    var r = { articolo: art, asse: asse, quote: {}, importi: {} };
+    var voci = { coniuge: q.coniuge, figli: q.figli, ascendenti: q.ascendenti, disponibile: disp };
+    for (var k in voci) { r.quote[k] = testo(voci[k]); r.importi[k] = euro(asse * val(voci[k])); }
+    r.quotaPerFiglio = figli > 0 ? testo(per(q.figli, F(1, figli))) : null;
+    r.importoPerFiglio = figli > 0 ? euro(asse * val(q.figli) / figli) : null;
+
+    // diritto di abitazione del coniuge (art. 540 c. 2): grava sulla disponibile, poi sulla riserva del coniuge, poi su quella dei figli
+    if (coniuge && abitazione && num(abitazione.valoreCasa)) {
+      var u = usufruttoVitalizio(abitazione.valoreCasa, abitazione.etaConiuge);
+      if (u.errore) r.abitazione = u;
+      else {
+        var resto = u.usufrutto, su = {};
+        ['disponibile', 'coniuge', 'figli'].forEach(function (k) {
+          var prel = Math.min(resto, r.importi[k] || 0); su[k] = prel; resto -= prel;
+        });
+        r.abitazione = { valore: u.usufrutto, coefficiente: u.coefficiente, gravaSu: su, nonCoperto: resto,
+                         disponibileResidua: r.importi.disponibile - su.disponibile };
+      }
+    }
+    return r;
+  }
+
+  // ---------- 2b. senza testamento (artt. 565–586 c.c.) ----------
+  // Ripartizione dell'art. 571 tra genitori/ascendenti e fratelli: per capi, unilaterali a metà, genitori almeno 1/2.
+  function art571(unitaAsc, germani, unilaterali, totale) {
+    var pesoAsc = 2 * unitaAsc, pesoFr = 2 * germani + unilaterali, out = { ascendenti: F(0), germano: F(0), unilaterale: F(0) };
+    if (!pesoAsc && !pesoFr) return out;
+    var quotaAsc = pesoAsc ? F(pesoAsc, pesoAsc + pesoFr) : F(0);
+    if (pesoAsc && pesoFr && minore(quotaAsc, F(1, 2))) quotaAsc = F(1, 2);
+    var quotaFr = meno(F(1), quotaAsc);
+    out.ascendenti = per(quotaAsc, totale);
+    if (pesoFr) { out.germano = per(per(quotaFr, F(2, pesoFr)), totale); out.unilaterale = per(per(quotaFr, F(1, pesoFr)), totale); }
+    return out;
+  }
+
+  function senzaTestamento(s, asse) {
+    var coniuge = !!s.coniuge, figli = intero(s.figli), gen = Math.min(2, intero(s.genitori));
+    var altriAsc = !!s.altriAscendenti && gen === 0, germ = intero(s.germani), unil = intero(s.unilaterali);
+    var unitaAsc = gen || (altriAsc ? 1 : 0); // senza genitori, gli altri ascendenti prendono la quota di un genitore (art. 571 c. 3; ripartizione per linee art. 569)
+    var righe = [], art;
+    var add = function (chi, f, n) { righe.push({ chi: chi, quota: f, numero: n || 1 }); };
+    if (figli > 0) {
+      if (coniuge) { var qc = figli === 1 ? F(1, 2) : F(1, 3); add('Coniuge', qc); add('Ciascun figlio', per(meno(F(1), qc), F(1, figli)), figli); art = 'art. 581 c.c.'; }
+      else { add('Ciascun figlio', F(1, figli), figli); art = 'art. 566 c.c.'; }
+    } else if (coniuge) {
+      if (!unitaAsc && !germ && !unil) { add('Coniuge', F(1)); art = 'art. 583 c.c.'; }
+      else {
+        add('Coniuge', F(2, 3)); art = 'art. 582 c.c.';
+        var p = art571(unitaAsc, germ, unil, F(1, 3));
+        if (unitaAsc && (germ || unil) && minore(p.ascendenti, F(1, 4))) { // agli ascendenti in ogni caso 1/4 dell'eredità
+          var resto = F(1, 12), peso = 2 * germ + unil;
+          p = { ascendenti: F(1, 4), germano: per(resto, F(2, peso)), unilaterale: per(resto, F(1, peso)) };
+        }
+        pushAsc(p);
+      }
+    } else if (unitaAsc || germ || unil) {
+      art = (germ || unil) ? (unitaAsc ? 'art. 571 c.c.' : 'art. 570 c.c.') : (gen ? 'art. 568 c.c.' : 'art. 569 c.c.');
+      pushAsc(art571(unitaAsc, germ, unil, F(1)));
+    } else art = 'art. 572 c.c. (altri parenti fino al 6° grado) o, in mancanza, Stato: fuori dall’ambito della utility';
+
+    function pushAsc(p) {
+      if (unitaAsc) { if (gen) add(gen === 2 ? 'Ciascun genitore' : 'Genitore', per(p.ascendenti, F(1, gen)), gen); else add('Altri ascendenti (insieme, ripartiti per linee: art. 569 c.c.)', p.ascendenti); }
+      if (germ) add('Ciascun fratello o sorella germani', p.germano, germ);
+      if (unil) add('Ciascun fratello o sorella unilaterali', p.unilaterale, unil);
+    }
+    var A = num(asse), somma = F(0);
+    righe.forEach(function (r) { somma = piu(somma, per(r.quota, F(r.numero))); r.importo = euro(A * val(r.quota)); r.quota = testo(r.quota); });
+    return { articolo: art, asse: A, righe: righe, controllo: testo(somma) };
+  }
+
+  // ---------- 3. imposte ----------
+  function impostaSuccessione(beneficiari) {
+    var C = D.imposta.categorie, tot = 0;
+    var righe = (beneficiari || []).map(function (b) {
+      var c = C[b.categoria] || C.altri, V = num(b.valore);
+      var fr = b.disabile ? D.imposta.franchigiaDisabilita : c.franchigia;
+      var imp = Math.max(0, V - fr), dovuta = euro(imp * c.aliquota); tot += dovuta;
+      return { nome: b.nome || '', categoria: c.etichetta, valore: V, franchigia: fr, imponibile: imp, aliquota: c.aliquota, imposta: dovuta };
+    });
+    return { righe: righe, totale: tot };
+  }
+
+  function valoreCatastale(rendita, tipo) {
+    var M = D.valoreCatastale.moltiplicatori[tipo], R = num(rendita);
+    if (!M) return { errore: 'Tipologia non riconosciuta.' };
+    var riv = M.terreno ? D.valoreCatastale.rivalutazioneTerreni : D.valoreCatastale.rivalutazioneFabbricati;
+    return { rendita: R, rivalutazione: riv, moltiplicatore: M.m, valore: euro(R * (1 + riv) * M.m), nota: M.nota || null };
+  }
+
+  // Immobili con prima casa: 200 € fissi per ciascuna imposta e per immobile (pertinenza contata con la casa);
+  // altri immobili: proporzionale sulla somma dei valori, con minimo di 200 € per ciascuna imposta.
+  function ipocatastali(immobili) {
+    var I = D.ipocatastali, nPC = 0, base = 0;
+    (immobili || []).forEach(function (x) { if (x.primaCasa) nPC++; else base += num(x.valoreCatastale); });
+    var ipo = 0, cat = 0;
+    if (base > 0) { ipo = Math.max(I.minimo, euro(base * I.ipotecaria)); cat = Math.max(I.minimo, euro(base * I.catastale)); }
+    ipo += nPC * I.fissaPrimaCasa; cat += nPC * I.fissaPrimaCasa;
+    return { primaCasa: nPC, baseProporzionale: base, ipotecaria: ipo, catastale: cat, totale: ipo + cat };
+  }
+
+  return { F: F, testo: testo, saggio: saggio, coefficiente: coefficiente, usufruttoVitalizio: usufruttoVitalizio,
+           usufruttoTermine: usufruttoTermine, riserva: riserva, senzaTestamento: senzaTestamento,
+           impostaSuccessione: impostaSuccessione, valoreCatastale: valoreCatastale, ipocatastali: ipocatastali };
+})();
+
+
+/* Interfaccia: legge i campi, chiama Motore, scrive i risultati sul foglio bianco. Nessun dato lascia il browser. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0, useGrouping: 'always' });
+  var eur = function (x) { return fmt.format(Math.round(x)) + '\u00a0€'; };
+  var pct = function (x, d) { return (x * 100).toLocaleString('it-IT', { maximumFractionDigits: d === undefined ? 1 : d }) + '%'; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var n = function (id) { var v = $(id).value.trim(); return v === '' ? null : Number(v); };
+  var nbsp = function (s) { return String(s).replace(/art\. /g, 'art.\u00a0').replace(/ c\.c\./g, '\u00a0c.c.'); };
+  var oggi = new Date().toLocaleDateString('it-IT');
+  var V = DATI.verificatoIl;
+
+  var FONTI = {
+    coeff: 'Coefficienti: ' + DATI.usufrutto.fonte + '. Saggio fiscale 2,5% (minimo di legge: art. 102 c. 3 e art. 50 D.Lgs 123/2025); tasso legale 2026 1,60% (DM MEF 10/12/2025). Verifica del ' + V + '.',
+    cc: 'Codice civile, testo vigente su Normattiva, verificato il ' + V + '; L. 55/2024 non pertinente (riguarda le professioni pedagogiche).',
+    imp: 'Aliquote e franchigie: ' + DATI.imposta.fonte + '. Verifica del ' + V + '.',
+    cat: 'Ipotecaria 2% e catastale 1%, minimo 200 € ciascuna, prima casa 200 € fissi: D.Lgs 123/2025 Allegato 2 e art. 79 (già D.Lgs 347/1990). Valore catastale: ' + DATI.valoreCatastale.fonte + '. Verifica del ' + V + '.'
+  };
+  $('src-usu').textContent = FONTI.coeff;
+  $('src-imp').textContent = FONTI.imp;
+  $('src-cat').textContent = FONTI.cat;
+
+  var AVV_USU = '<p class="avviso"><strong>Valido fino al 31/12/2026.</strong> ' + esc(DATI.usufrutto.avviso) + '</p>';
+  var CHIUSURA = function (extra) {
+    return '<h2>Avvertenze</h2><ul class="list">' + (extra || '') +
+      '<li>Calcolo indicativo: non è un parere legale o fiscale. Per la pratica serve un professionista (notaio).</li>' +
+      '<li>La dichiarazione di successione è un adempimento separato; dal 2025 l’imposta si autoliquida nella dichiarazione.</li></ul>' +
+      '<div class="actions no-print"><button type="button" class="btn btn-primary js-stampa">Stampa o salva in PDF</button></div>' +
+      '<p class="print-only sheet-note">Stampato il ' + oggi + ' · Utility Giuliato&amp;Battistin «Eredità e nuda proprietà» · dati verificati il ' + V + ' · ' + esc(location.href.split('#')[0]) + '</p>';
+  };
+  function mostra(sec, html) {
+    sec.innerHTML = html; sec.hidden = false;
+    sec.classList.remove('reveal'); void sec.offsetWidth; sec.classList.add('reveal');
+    sec.querySelectorAll('.js-stampa').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
+    sec.focus({ preventScroll: true }); sec.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+  function errore(id, msg, campo) {
+    var e = $(id); e.textContent = msg; e.hidden = !msg;
+    document.querySelectorAll('[aria-invalid]').forEach(function (x) { x.removeAttribute('aria-invalid'); });
+    if (campo) { campo.setAttribute('aria-invalid', 'true'); campo.focus(); }
+    return !!msg;
+  }
+
+  // ---------- schede ----------
+  var tabs = ['usu', 'quo', 'imp'];
+  function apri(k, focus) {
+    tabs.forEach(function (t) {
+      var on = t === k; $('t-' + t).setAttribute('aria-selected', on); $('t-' + t).tabIndex = on ? 0 : -1; $('p-' + t).hidden = !on;
+    });
+    if (focus) $('t-' + k).focus();
+  }
+  tabs.forEach(function (t, i) {
+    $('t-' + t).addEventListener('click', function () { apri(t); });
+    $('t-' + t).addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); apri(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+
+  // ---------- 1. usufrutto ----------
+  function tipoU() { return document.querySelector('input[name=u-tipo]:checked').value; }
+  document.querySelectorAll('input[name=u-tipo]').forEach(function (r) {
+    r.addEventListener('change', function () { var t = tipoU() === 'ter'; $('w-uanni').hidden = !t; $('h-ueta').textContent = t ? 'Facoltativa per l’usufrutto a termine: serve per il limite del vitalizio.' : 'Il prospetto ufficiale copre 0–99 anni.'; });
+  });
+  $('f-usu').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = n('u-val'), eta = n('u-eta'), ter = tipoU() === 'ter', anni = n('u-anni');
+    if (!(val > 0)) return errore('e-usu', 'Inserisci il valore della piena proprietà.', $('u-val'));
+    if (!ter && (eta === null || eta < 0 || eta > 99 || eta % 1)) return errore('e-usu', 'Inserisci l’età in anni compiuti, da 0 a 99.', $('u-eta'));
+    if (ter && !(anni >= 1 && anni % 1 === 0)) return errore('e-usu', 'Inserisci la durata in anni interi.', $('u-anni'));
+    if (ter && eta !== null && (eta < 0 || eta > 99 || eta % 1)) return errore('e-usu', 'L’età, se indicata, va da 0 a 99 anni compiuti.', $('u-eta'));
+    errore('e-usu', '');
+    var r = ter ? Motore.usufruttoTermine(val, anni, eta) : Motore.usufruttoVitalizio(val, eta);
+    if (r.errore) return errore('e-usu', r.errore);
+    var h = [AVV_USU, '<p class="kicker">Valore fiscale</p><div class="split">',
+      '<div><span class="sheet-note">Usufrutto ' + (ter ? 'a termine, ' + r.anni + ' anni' : 'vitalizio') + '</span><span class="big">' + eur(r.usufrutto) + '</span><span class="sheet-note">' + pct(r.percentuale) + ' della piena proprietà</span></div>',
+      '<div><span class="sheet-note">Nuda proprietà</span><span class="big">' + eur(r.nuda) + '</span><span class="sheet-note">' + pct(1 - r.percentuale) + ' della piena proprietà</span></div></div>',
+      '<h2>Come si arriva al numero</h2><div class="tbl-wrap"><table><tbody>',
+      '<tr><td>Valore della piena proprietà</td><td>' + eur(r.piena) + '</td></tr>',
+      '<tr><td>Saggio fiscale<small>Tasso legale 2026 1,60%, sotto il minimo di legge: si applica 2,5%</small></td><td>' + pct(r.saggio) + '</td></tr>',
+      '<tr><td>Annualità (piena proprietà × saggio)</td><td>' + eur(r.annualita) + '</td></tr>'];
+    if (ter) {
+      h.push('<tr><td>Valore attuale di ' + r.anni + ' annualità al 2,5% (rendita posticipata)</td><td>' + eur(r.usufrutto) + '</td></tr>');
+      if (r.limiteVitalizio !== null) h.push('<tr><td>Limite: usufrutto vitalizio all’età indicata</td><td>' + eur(r.limiteVitalizio) + '</td></tr>');
+    } else h.push('<tr><td>Coefficiente per età ' + esc(r.fascia) + ' anni</td><td>' + r.coefficiente + '</td></tr><tr class="strong"><td>Usufrutto (annualità × coefficiente)</td><td>' + eur(r.usufrutto) + '</td></tr>');
+    h.push('</tbody></table></div><p class="sheet-note">' + esc(FONTI.coeff) + '</p>');
+    mostra($('r-usu'), h.join('') + CHIUSURA('<li>È il valore ai fini delle imposte (registro, successione, donazione). Il prezzo di mercato della nuda proprietà può essere diverso: dipende dall’immobile e dalla trattativa.</li><li>Usufrutto congiuntivo a più persone e usufrutto a favore di società: non calcolati.</li>'));
+  });
+
+  // ---------- 2. quote ----------
+  function modoQ() { return document.querySelector('input[name=q-modo]:checked').value; }
+  function aggiornaQ() {
+    var st = modoQ() === 'st';
+    $('w-st').hidden = !st; $('w-ris-asc').hidden = st; $('w-don').hidden = st; $('w-abit').hidden = st || !$('q-con').checked;
+    $('w-abit-f').hidden = !$('q-abit').checked;
+    $('w-altriasc').hidden = $('q-gen').value !== '0';
+  }
+  document.querySelectorAll('input[name=q-modo]').forEach(function (r) { r.addEventListener('change', aggiornaQ); });
+  ['q-con', 'q-abit', 'q-gen'].forEach(function (id) { $(id).addEventListener('change', aggiornaQ); });
+  aggiornaQ();
+
+  $('f-quo').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var st = modoQ() === 'st', rel = n('q-rel'), fig = n('q-fig') || 0;
+    if (rel === null || rel < 0) return errore('e-quo', 'Inserisci il valore dei beni del defunto (anche 0).', $('q-rel'));
+    if (fig < 0 || fig % 1) return errore('e-quo', 'Il numero di figli deve essere un intero.', $('q-fig'));
+    var abit = null;
+    if (!st && $('q-con').checked && $('q-abit').checked) {
+      var vc = n('q-casa'), ec = n('q-etac');
+      if (!(vc > 0)) return errore('e-quo', 'Inserisci il valore della casa familiare.', $('q-casa'));
+      if (ec === null || ec < 0 || ec > 99 || ec % 1) return errore('e-quo', 'Inserisci l’età del coniuge (0–99).', $('q-etac'));
+      abit = { valoreCasa: vc, etaConiuge: ec };
+    }
+    errore('e-quo', '');
+    var h = [];
+    if (!st) {
+      var r = Motore.riserva({ coniuge: $('q-con').checked, figli: fig, ascendenti: $('q-asc').checked }, { relictum: rel, debiti: n('q-deb') || 0, donazioni: n('q-don') || 0 }, abit);
+      h.push('<p class="kicker">Riserva e disponibile · ' + esc(nbsp(r.articolo)) + '</p>');
+      h.push('<div class="split"><div><span class="sheet-note">Asse per il calcolo (art. 556)</span><span class="big">' + eur(r.asse) + '</span><span class="sheet-note">beni − debiti + donazioni</span></div>');
+      h.push('<div><span class="sheet-note">Disponibile</span><span class="big">' + eur(r.importi.disponibile) + '</span><span class="sheet-note">quota ' + r.quote.disponibile + ': ciò di cui si poteva disporre liberamente</span></div></div>');
+      h.push('<h2>Quote di riserva</h2><div class="tbl-wrap"><table><thead><tr><th>Legittimario</th><th>Quota</th><th>Importo</th></tr></thead><tbody>');
+      if (r.quote.coniuge !== '0') h.push('<tr><td>Coniuge o parte dell’unione civile</td><td>' + r.quote.coniuge + '</td><td>' + eur(r.importi.coniuge) + '</td></tr>');
+      if (r.quote.figli !== '0') h.push('<tr><td>Figli, insieme<small>' + fig + (fig === 1 ? ' figlio' : ' figli, ' + r.quotaPerFiglio + ' ciascuno = ' + eur(r.importoPerFiglio)) + '</small></td><td>' + r.quote.figli + '</td><td>' + eur(r.importi.figli) + '</td></tr>');
+      if (r.quote.ascendenti !== '0') h.push('<tr><td>Ascendenti, insieme<small>Ripartizione tra loro: art. 569 c.c.</small></td><td>' + r.quote.ascendenti + '</td><td>' + eur(r.importi.ascendenti) + '</td></tr>');
+      h.push('<tr class="strong"><td>Disponibile</td><td>' + r.quote.disponibile + '</td><td>' + eur(r.importi.disponibile) + '</td></tr></tbody></table></div>');
+      if (r.abitazione) {
+        var a = r.abitazione;
+        if (a.errore) h.push('<p class="sheet-note">' + esc(a.errore) + '</p>');
+        else {
+          h.push('<h2>Diritto di abitazione del coniuge</h2><div class="tbl-wrap"><table><tbody>');
+          h.push('<tr class="strong"><td>Valore del diritto (casa × 2,5% × coefficiente ' + a.coefficiente + ')</td><td>' + eur(a.valore) + '</td></tr>');
+          h.push('<tr><td>Grava sulla disponibile</td><td>' + eur(a.gravaSu.disponibile) + '</td></tr>');
+          if (a.gravaSu.coniuge) h.push('<tr><td>Grava sulla riserva del coniuge</td><td>' + eur(a.gravaSu.coniuge) + '</td></tr>');
+          if (a.gravaSu.figli) h.push('<tr><td>Grava sulla riserva dei figli</td><td>' + eur(a.gravaSu.figli) + '</td></tr>');
+          h.push('<tr><td>Disponibile che resta libera</td><td>' + eur(a.disponibileResidua) + '</td></tr>');
+          if (a.nonCoperto > 0) h.push('<tr><td>Parte non coperta dalle quote calcolate</td><td>' + eur(a.nonCoperto) + '</td></tr>');
+          h.push('</tbody></table></div>');
+        }
+      }
+      h.push('<p class="sheet-note">' + esc(FONTI.cc) + '</p>');
+      mostra($('r-quo'), h.join('') + CHIUSURA('<li>La riserva è il minimo garantito per legge ai legittimari: chi la ritiene lesa da testamento o donazioni può agire in riduzione. Il calcolo non verifica lesioni né imputazioni.</li><li>Fuori ambito: collazione, rappresentazione oltre il primo grado, indegnità, rinunce, beni in comunione dei coniugi da separare prima.</li>'));
+    } else {
+      var s = Motore.senzaTestamento({ coniuge: $('q-con').checked, figli: fig, genitori: Number($('q-gen').value), germani: n('q-ger') || 0, unilaterali: n('q-uni') || 0, altriAscendenti: $('q-altriasc').checked }, Math.max(0, rel - (n('q-deb') || 0)));
+      h.push('<p class="kicker">Senza testamento · ' + esc(nbsp(s.articolo)) + '</p>');
+      h.push('<div class="split"><div><span class="sheet-note">Eredità netta (beni − debiti)</span><span class="big">' + eur(s.asse) + '</span></div></div>');
+      if (s.righe.length) {
+        h.push('<h2>Quote di legge</h2><div class="tbl-wrap"><table><thead><tr><th>Erede</th><th>Quota</th><th>Importo</th></tr></thead><tbody>');
+        s.righe.forEach(function (x) { h.push('<tr><td>' + esc(x.chi) + (x.numero > 1 ? '<small>' + x.numero + ' persone</small>' : '') + '</td><td>' + x.quota + '</td><td>' + eur(x.importo) + '</td></tr>'); });
+        h.push('</tbody></table></div><p class="sheet-note">Somma delle quote: ' + s.controllo + '.</p>');
+      } else h.push('<p class="sheet-note">' + esc(s.articolo) + '.</p>');
+      h.push('<p class="sheet-note">' + esc(FONTI.cc) + '</p>');
+      mostra($('r-quo'), h.join('') + CHIUSURA('<li>Con coniuge, ascendenti e fratelli insieme, agli ascendenti spetta in ogni caso un quarto dell’eredità (art. 582 c.c.). Senza genitori, gli altri ascendenti prendono la quota di un genitore, divisa per linee (artt. 569 e 571).</li><li>Fuori ambito: rappresentazione dei discendenti di figli o fratelli premorti, parenti oltre i fratelli (art. 572), rinunce.</li>'));
+    }
+  });
+
+  // ---------- 3. imposte ----------
+  var CAT = DATI.imposta.categorie, MOL = DATI.valoreCatastale.moltiplicatori, nb = 0, ni = 0;
+  function opz(obj, salta) { var o = ''; for (var k in obj) if (k !== salta) o += '<option value="' + k + '">' + esc(obj[k].etichetta) + '</option>'; return o; }
+  function addBen() {
+    var i = ++nb, d = document.createElement('div'); d.className = 'row'; d.dataset.i = i;
+    d.innerHTML = '<div class="field"><label for="b-nome' + i + '">Nome (facoltativo)</label><input type="text" id="b-nome' + i + '" autocomplete="off" placeholder="Es. Figlio 1"></div>' +
+      '<div class="field"><label for="b-cat' + i + '">Rapporto con il defunto</label><select id="b-cat' + i + '">' + opz(CAT) + '</select></div>' +
+      '<div class="field"><label for="b-val' + i + '">Valore netto ricevuto (euro)</label><input type="number" id="b-val' + i + '" min="0" step="1000" inputmode="decimal"></div>' +
+      '<label class="choice"><input type="checkbox" id="b-dis' + i + '"> Disabilità grave (L. 104/1992, art. 3 c. 3)</label>' +
+      '<button type="button" class="btn-x" aria-label="Rimuovi beneficiario">Rimuovi</button>';
+    d.querySelector('select').value = 'linearetta';
+    d.querySelector('.btn-x').addEventListener('click', function () { if ($('i-ben').children.length > 1) d.remove(); });
+    $('i-ben').appendChild(d);
+  }
+  function addImm() {
+    var i = ++ni, d = document.createElement('div'); d.className = 'row'; d.dataset.i = i;
+    d.innerHTML = '<div class="field"><label for="m-mod' + i + '">Come indichi il valore</label><select id="m-mod' + i + '"><option value="ren">Dalla rendita catastale</option><option value="val">Valore già calcolato</option></select></div>' +
+      '<div class="field"><label for="m-tip' + i + '">Categoria</label><select id="m-tip' + i + '">' + opz(MOL, 'primaCasa') + '</select><span class="hint">Con la spunta prima casa si usa il moltiplicatore 110.</span></div>' +
+      '<div class="field"><label for="m-ren' + i + '">Rendita o reddito dominicale (euro)</label><input type="number" id="m-ren' + i + '" min="0" step="0.01" inputmode="decimal"></div>' +
+      '<label class="choice"><input type="checkbox" id="m-pc' + i + '"> Prima casa per almeno un erede (non A/1, A/8, A/9)</label>' +
+      '<button type="button" class="btn-x" aria-label="Rimuovi immobile">Rimuovi</button>';
+    var mod = d.querySelector('#m-mod' + i), lab = d.querySelector('label[for=m-ren' + i + ']'), tip = d.querySelector('#m-tip' + i);
+    mod.addEventListener('change', function () { var v = mod.value === 'val'; tip.parentNode.hidden = v; lab.textContent = v ? 'Valore imponibile (euro)' : 'Rendita o reddito dominicale (euro)'; });
+    d.querySelector('.btn-x').addEventListener('click', function () { d.remove(); });
+    $('i-imm').appendChild(d);
+  }
+  $('i-addben').addEventListener('click', addBen); $('i-addimm').addEventListener('click', addImm);
+  addBen(); addImm();
+
+  $('f-imp').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ben = [], imm = [], bad = null;
+    [].forEach.call($('i-ben').children, function (d) {
+      var i = d.dataset.i, v = $('b-val' + i).value.trim();
+      if (v === '' || Number(v) < 0) { bad = bad || $('b-val' + i); return; }
+      ben.push({ nome: $('b-nome' + i).value.trim(), categoria: $('b-cat' + i).value, valore: Number(v), disabile: $('b-dis' + i).checked });
+    });
+    if (bad) return errore('e-imp', 'Inserisci il valore ricevuto da ciascun beneficiario.', bad);
+    [].forEach.call($('i-imm').children, function (d) {
+      var i = d.dataset.i, x = $('m-ren' + i).value.trim(); if (x === '') return;
+      var pc = $('m-pc' + i).checked, viaRen = $('m-mod' + i).value === 'ren', tip = pc ? 'primaCasa' : $('m-tip' + i).value;
+      var vc = viaRen ? Motore.valoreCatastale(Number(x), tip) : { valore: Math.round(Number(x)), moltiplicatore: null };
+      imm.push({ primaCasa: pc, valoreCatastale: vc.valore, det: vc, tip: tip, viaRen: viaRen });
+    });
+    errore('e-imp', '');
+    var t = Motore.impostaSuccessione(ben), ic = Motore.ipocatastali(imm);
+    var h = ['<p class="kicker">Stima delle imposte</p><div class="split">',
+      '<div><span class="sheet-note">Imposta di successione</span><span class="big">' + eur(t.totale) + '</span></div>',
+      '<div><span class="sheet-note">Ipotecaria e catastale</span><span class="big">' + eur(ic.totale) + '</span></div>',
+      '<div><span class="sheet-note">Totale stimato</span><span class="big">' + eur(t.totale + ic.totale) + '</span></div></div>',
+      '<h2>Imposta di successione per beneficiario</h2><div class="tbl-wrap"><table class="resp"><thead><tr><th>Beneficiario</th><th>Valore</th><th>Franchigia</th><th>Aliquota</th><th>Imposta</th></tr></thead><tbody>'];
+    t.righe.forEach(function (r, k) { h.push('<tr><td>' + esc(r.nome || 'Beneficiario ' + (k + 1)) + '<small>' + esc(r.categoria) + '</small></td><td data-label="Valore">' + eur(r.valore) + '</td><td data-label="Franchigia">' + (r.franchigia ? eur(r.franchigia) : 'nessuna') + '</td><td data-label="Aliquota">' + pct(r.aliquota, 0) + '</td><td data-label="Imposta">' + eur(r.imposta) + '</td></tr>'); });
+    h.push('</tbody></table></div><p class="sheet-note">' + esc(FONTI.imp) + '</p>');
+    if (imm.length) {
+      h.push('<h2>Imposte ipotecaria e catastale</h2><div class="tbl-wrap"><table class="resp"><thead><tr><th>Immobile</th><th>Valore imponibile</th><th>Regime</th></tr></thead><tbody>');
+      imm.forEach(function (x, k) {
+        var det = x.viaRen ? '<small>' + esc(MOL[x.tip].etichetta) + ': ' + x.det.rendita.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' × ' + (1 + x.det.rivalutazione).toLocaleString('it-IT') + ' × ' + x.det.moltiplicatore.toLocaleString('it-IT') + '</small>' : '';
+        h.push('<tr><td>Immobile ' + (k + 1) + det + '</td><td data-label="Valore imponibile">' + eur(x.valoreCatastale) + '</td><td data-label="Regime">' + (x.primaCasa ? 'Prima casa: 200 € + 200 €' : 'Proporzionale 2% + 1%') + '</td></tr>');
+      });
+      h.push('<tr><td>Imposta ipotecaria</td><td colspan="2" data-label="Importo">' + eur(ic.ipotecaria) + '</td></tr><tr><td>Imposta catastale</td><td colspan="2" data-label="Importo">' + eur(ic.catastale) + '</td></tr>');
+      h.push('<tr class="strong"><td>Totale</td><td colspan="2" data-label="Importo">' + eur(ic.totale) + '</td></tr></tbody></table></div>');
+      h.push('<p class="sheet-note">Il minimo di 200 € per imposta si applica al totale proporzionale della successione; per ogni immobile prima casa (con le pertinenze) si aggiungono 200 € fissi per imposta. ' + esc(FONTI.cat) + '</p>');
+    }
+    mostra($('r-imp'), h.join('') + CHIUSURA('<li>Il valore di ciascun beneficiario è al netto di debiti e oneri. Per gli immobili si usa di norma il valore catastale: non è sottoposto a rettifica se dichiarato almeno pari a rendita rivalutata × moltiplicatore (art. 309 c. 6 D.Lgs 141/2026, già art. 34 c. 5 D.Lgs 346/1990).</li><li>Le donazioni ricevute in vita non riducono la franchigia della successione: il coacervo successorio è abrogato dal 2025 (D.Lgs 139/2024).</li><li>Escluse: imposta di bollo, tasse ipotecarie, tributi speciali catastali, riduzioni e detrazioni (art. 110 D.Lgs 123/2025) e beni esenti.</li><li>Parte dell’unione civile: stessa aliquota e franchigia del coniuge (L. 76/2016, art. 1 c. 20). Convivente di fatto: 8% senza franchigia.</li>'));
+  });
+
+  // ---------- altezza per l'iframe ----------
+  if (document.documentElement.classList.contains('embedded') && window.parent !== window) {
+    var last = 0;
+    var invia = function () {
+      var height = Math.ceil(document.documentElement.getBoundingClientRect().height);
+      if (height && height !== last) { last = height; window.parent.postMessage({ source: 'gb-calcolatore', type: 'height', height: height }, '*'); }
+    };
+    if ('ResizeObserver' in window) new ResizeObserver(invia).observe(document.body);
+    window.addEventListener('load', invia); invia();
+  }
+})();
+
+</script>
+</body>
+</html>
