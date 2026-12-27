@@ -1,0 +1,178 @@
+# FONTI — Progetto 4, Pacchetto eredità e nuda proprietà
+
+Sosta S1. Data di verifica di tutte le voci: **27 dicembre 2026**. Solo fonti ufficiali: Gazzetta Ufficiale (GU), Normattiva, Agenzia delle Entrate, Camera e Senato. I siti di terzi sono citati solo come riscontro, mai come fonte da trascrivere.
+
+Legenda: ✅ verificato su fonte ufficiale · ⚠️ divergenza o correzione della specifica · ⛔ bloccante, fonte ufficiale non ancora disponibile.
+
+---
+
+## 0. Correzioni alla specifica (SPEC-CLI.md)
+
+| Voce nella specifica | Esito della verifica | Stato |
+|---|---|---|
+| Tasso legale 2026 = 2,5% (DM MEF 24/12/2025) | Il tasso legale 2026 è **1,60%** (DM MEF 10/12/2025, GU n. 289 del 13/12/2025). Il DM del 24/12/2025 è un altro decreto: quello dei coefficienti, che usa **2,5% come misura minima** per legge, non come tasso legale. | ⚠️ |
+| Coefficienti 2026 aggiornati per effetto del D.Lgs 139/2024 | Confermato: prospetto al 2,5% (Allegato 1 D.Lgs 139/2024), richiamato dal DM 24/12/2025, valido per il 2026. | ✅ |
+| D.Lgs 123/2025 vigente dal 1° gennaio 2026 | Applicazione **rinviata al 1° gennaio 2027** dal D.L. 200/2025, art. 4, c. 5, che ha modificato l'art. 205 del Testo unico. Fino al 31/12/2026 restano vigenti D.P.R. 131/1986, D.Lgs 346/1990 e D.Lgs 347/1990. | ⚠️ |
+| L. 55/2024 come possibile riforma delle quote | La L. 15 aprile 2024, n. 55 riguarda le **professioni pedagogiche ed educative**. Non tocca le successioni ed è **fuori dalla base normativa**. Su Normattiva gli artt. 536–586 c.c. non risultano modificati dopo il 2014. | ⚠️ |
+| Tasso legale 2027 | **3,40%** dal 1° gennaio 2027 (DM MEF 14/12/2026, GU n. 291 del 15/12/2026). Supera la soglia del 2,5%, quindi i coefficienti vanno riaggiornati con un nuovo decreto. | ⛔ vedi §1.3 |
+
+---
+
+## 1. Usufrutto e nuda proprietà
+
+### 1.1 Tasso legale (art. 1284 c.c.)
+
+| Periodo | Tasso | Atto | Fonte | Stato |
+|---|---|---|---|---|
+| 1/1/2026–31/12/2026 | 1,60% | DM MEF 10/12/2025, GU n. 289 del 13/12/2025 | [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06705&atto.dataPubblicazioneGazzetta=2025-12-13&tipoSerie=serie_generale&tipoVigenza=originario) | ✅ |
+| dal 1/1/2027 | 3,40% | DM MEF 14/12/2026, GU n. 291 del 15/12/2026 | [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26A06595&atto.dataPubblicazioneGazzetta=2026-12-15&tipoSerie=serie_generale&tipoVigenza=originario) | ✅ |
+
+Riscontro: la tabella degli interessi legali della [CCIAA di Vicenza](https://vi.camcom.it/downloadDoc.php?f=all_4716_1_Indici_STAT_InteressiLegali_Dic26.xlsx&id=4716&r=2) riporta 1,6% per il 2026 e 3,4% dal 2027.
+
+### 1.2 Regola di calcolo (testo di legge, nessun calcolo eseguito)
+
+- **Soglia minima.** Ai fini fiscali non si può assumere un saggio inferiore al 2,5%. Fonti: art. 46, c. 5-ter, D.P.R. 131/1986 e art. 17, c. 1-ter, D.Lgs 346/1990, introdotti dal D.Lgs 139/2024, vigenti fino al 31/12/2026. Dal 2027 la regola è all'**art. 102, c. 3**, e all'art. 50 del D.Lgs 123/2025 ([Normattiva, art. 102 vigente al 01/01/2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123:1~art102!vig=2027-01-01)). ✅
+- **Usufrutto vitalizio.** L'annualità è il valore della piena proprietà moltiplicato per il saggio legale. Il valore dell'usufrutto è l'annualità moltiplicata per il coefficiente dell'età dell'usufruttuario. La nuda proprietà è la piena proprietà meno l'usufrutto. Fonti: art. 48 D.P.R. 131/1986 e art. 14, c. 1, lett. c), D.Lgs 346/1990, citati testualmente nel preambolo del [DM 24/12/2025](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2025-12-31&atto.codiceRedazionale=25A07054&atto.tipoProvvedimento=DECRETO). Dal 2027 la stessa regola è agli artt. 50–51 del D.Lgs 123/2025. ✅
+- **Usufrutto a termine.** Valore attuale dell'annualità al saggio legale (non sotto il 2,5%), per la durata. Se è prevista la cessazione per morte, il valore non può superare quello dell'usufrutto vitalizio. Fonti: art. 46, c. 2, lett. b), e c. 4, D.P.R. 131/1986; dal 2027 art. 50, c. 2, lett. b), e c. 4, D.Lgs 123/2025 (testo nel [supplemento ordinario della GU n. 186/2025](https://www.gazzettaufficiale.it/eli/gu/2025/08/12/186/so/29/sg/pdf)). ✅ Formula attuariale da fissare alla sosta S2 (rendita posticipata), con il testo di legge alla mano.
+- **Rendita perpetua.** Il multiplo è fissato a 40 volte l'annualità per il 2026 (DM 24/12/2025, art. 1, cc. 1–2). Non serve alla utility: annotato solo per completezza.
+
+### 1.3 Prospetto dei coefficienti
+
+**Valido per atti e successioni dal 1/1/2025 al 31/12/2026** (saggio di riferimento 2,5%):
+
+| Età dell'usufruttuario (anni compiuti) | Coefficiente |
+|---|---|
+| 0–20 | 38 |
+| 21–30 | 36 |
+| 31–40 | 34 |
+| 41–45 | 32 |
+| 46–50 | 30 |
+| 51–53 | 28 |
+| 54–56 | 26 |
+| 57–60 | 24 |
+| 61–63 | 22 |
+| 64–66 | 20 |
+| 67–69 | 18 |
+| 70–72 | 16 |
+| 73–75 | 14 |
+| 76–78 | 12 |
+| 79–82 | 10 |
+| 83–86 | 8 |
+| 87–92 | 6 |
+| 93–99 | 4 |
+
+Tre fonti ufficiali concordanti, trascritte una per una:
+1. Allegato 1 al D.Lgs 18 settembre 2024, n. 139, nella [GU n. 231 del 2/10/2024](https://www.gazzettaufficiale.it/eli/gu/2024/10/02/231/sg/pdf). ✅
+2. [DM MEF 24/12/2025](https://www.gazzettaufficiale.it/eli/id/2025/12/31/25A07054/SG), GU n. 302 del 31/12/2025, art. 1, c. 3: per il 2026 rinvia all'Allegato 1 del D.Lgs 139/2024 e non allega un nuovo prospetto. Si applica alle successioni aperte e alle donazioni dal 1/1/2026 (art. 2). ✅
+3. Allegato 4 al D.Lgs 123/2025, [testo GU](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=41&art.flagTipoArticolo=5&art.codiceRedazionale=25G00124&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-08-12&art.progressivo=0): stessi valori. È il prospetto di partenza del Testo unico, che il decreto annuale andrà a modificare. ✅
+
+Riscontro non ufficiale: [CNN Notizie del Notariato, 2/1/2026](https://cnnnotizie.notariato.it/articoli/2026-01-02-Anche%20nel%202026%20invariati%20i%20coefficienti%20per%20il%20valore%20dei%20diritti%20di%20usufrutto%20a%20vita%20e%20di%20rendite%20o%20pensioni%20vitalizie.pdf), «invariati nel 2026».
+
+⚠️ **Divergenza da dichiarare.** La pagina Normattiva del prospetto allegato al D.P.R. 131/1986 ([link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131:4~art1!vig=2026-12-23)) mostra ancora una tabella «calcolata al saggio di interesse del 3 per cento» (per esempio 64–66 anni = 16,00), indicata come «in vigore dal 13-1-2024 al 31-12-2026». Contraddice il DM 24/12/2025 e l'Allegato 1 del D.Lgs 139/2024, che per le stesse età danno 20. Prevalgono i due atti in GU, perché il prospetto vigente è sostituito dal decreto ministeriale e Normattiva non ne ha recepito l'aggiornamento. La tabella al 3% non sarà usata, e la divergenza va nel README.
+
+⛔ **Bloccante: prospetto per il 2027.** Con il tasso legale al 3,40% il MEF deve pubblicare in GU un nuovo prospetto entro il 31/12/2026, con efficacia dal 1/1/2027 (art. 46, c. 5-bis, D.P.R. 131/1986; art. 102, c. 2, D.Lgs 123/2025). Al 27/12/2026 **non risulta pubblicato**: cercato in GU e nei comunicati, senza esito. Le stime circolate (per esempio il multiplo 29,41 = 1/3,4%) vengono da siti di terzi e **non saranno trascritte**.
+
+### 1.4 Ambito: valore fiscale e valore di mercato
+
+I coefficienti danno il **valore fiscale** (base imponibile per registro, successione e donazione). Il prezzo di mercato della nuda proprietà può discostarsene. La pagina lo dichiarerà, senza proporre una stima di mercato alternativa.
+
+---
+
+## 2. Quote ereditarie (Codice civile, testo vigente su Normattiva)
+
+Tutti gli articoli sono letti su Normattiva il 27/12/2026, con URN `regio.decreto:1942-03-16;262:2~artNNN`. L'ultima modifica sostanziale è il D.Lgs 154/2013 (in vigore dal 7/2/2014); la L. 219/2012 ha eliminato la distinzione tra figli legittimi e naturali.
+
+### 2.1 Sotto-scheda «Riserva e disponibile» (artt. 536–552 c.c.)
+
+| Superstiti (legittimari) | Riserva | Disponibile | Articolo | Stato |
+|---|---|---|---|---|
+| Solo coniuge | 1/2 | 1/2 | [art. 540](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art540) | ✅ |
+| Un figlio solo | 1/2 | 1/2 | [art. 537, c. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art537) | ✅ |
+| Due o più figli | 2/3, in parti uguali | 1/3 | art. 537, c. 2 | ✅ |
+| Coniuge e un figlio | 1/3 il coniuge, 1/3 il figlio | 1/3 | [art. 542, c. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art542) | ✅ |
+| Coniuge e due o più figli | 1/4 il coniuge, 1/2 complessiva ai figli | 1/4 | art. 542, c. 2 | ✅ |
+| Solo ascendenti (nessun figlio) | 1/3 | 2/3 | [art. 538](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art538) | ✅ |
+| Coniuge e ascendenti (nessun figlio) | 1/2 il coniuge, 1/4 gli ascendenti | 1/4 | [art. 544](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art544) | ✅ |
+
+Note vincolanti:
+- I legittimari sono il coniuge, i figli (adottivi equiparati) e gli ascendenti ([art. 536](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art536)). **Fratelli e sorelle non sono legittimari**: in questa sotto-scheda non hanno riserva. I discendenti dei figli subentrano in luogo di questi (art. 536, c. 3).
+- Gli ascendenti sono riservatari solo in mancanza di figli (artt. 538 e 544); la ripartizione tra più ascendenti segue l'art. 569.
+- Al coniuge spettano in più i **diritti di abitazione** sulla casa familiare e di uso sui mobili, che gravano sulla disponibile (art. 540, c. 2). La utility li segnala senza valorizzarli; la stima si potrebbe fare con i coefficienti del §1, da decidere alla sosta S2.
+- Coniuge separato: stessi diritti se la separazione non gli è stata addebitata; se addebitata, si rinvia all'art. 548 c. 2 ([art. 585](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art585)). Va in avvertenza, senza calcolo.
+
+Casi di prova assegnati a questa sotto-scheda: coniuge e due figli → 1/4, 1/2, 1/4; solo coniuge → 1/2, 1/2. Coincidono con il testo degli artt. 542 e 540.
+
+### 2.2 Sotto-scheda «Senza testamento» (artt. 565–586 c.c.)
+
+| Superstiti | Quote | Articolo | Stato |
+|---|---|---|---|
+| Solo figli | tutto, in parti uguali | [art. 566](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art566) | ✅ |
+| Coniuge e un figlio | 1/2 il coniuge, 1/2 il figlio | [art. 581](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art581) | ✅ |
+| Coniuge e due o più figli | 1/3 il coniuge, 2/3 ai figli in parti uguali | art. 581 | ✅ |
+| Coniuge con ascendenti e/o fratelli e sorelle | 2/3 il coniuge; 1/3 agli altri secondo l'art. 571, salvo 1/4 dell'eredità garantito agli ascendenti | [art. 582](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art582) | ✅ |
+| Solo coniuge | tutto | [art. 583](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art583) | ✅ |
+| Solo genitori | in parti uguali, o tutto al superstite | [art. 568](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art568) | ✅ |
+| Genitori e fratelli e sorelle germani | per capi, ma ai genitori almeno 1/2 | [art. 571](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art571) | ✅ |
+| Solo fratelli e sorelle | in parti uguali; ai fratelli unilaterali metà della quota dei germani | [art. 570](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art570) | ✅ |
+| Altri ascendenti (senza genitori) | 1/2 alla linea paterna e 1/2 alla materna; se di grado diverso, tutto al più vicino | [art. 569](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art569) | ✅ |
+| Altri parenti | al parente più prossimo, non oltre il 6° grado | [art. 572](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art572) | ✅ |
+
+Ordine dei successibili: [art. 565](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art565). I figli adottivi sono equiparati ([art. 567](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art567)).
+
+Casi di prova proposti per questa sotto-scheda, distinti da quelli del §2.1: coniuge e due figli → 1/3 e 2/3 (1/3 ciascun figlio); coniuge e un figlio → 1/2 e 1/2; solo coniuge → tutto; coniuge, un genitore e un fratello → 2/3 al coniuge e il terzo residuo secondo l'art. 571 (esito da verificare alla sosta S2).
+
+Fuori ambito, con avvertenza in pagina: rappresentazione oltre il primo grado (artt. 467–469), unioni civili (L. 76/2016, art. 1, c. 21, non letta in questa sosta: se Marco la vuole in ambito, va verificata prima della S2), collazione e riunione fittizia, indegnità e rinuncia.
+
+---
+
+## 3. Imposte di successione (stima)
+
+### 3.1 Aliquote e franchigie
+
+| Beneficiario | Franchigia per beneficiario | Aliquota sull'eccedenza | Stato |
+|---|---|---|---|
+| Coniuge e parenti in linea retta | 1.000.000 € | 4% | ✅ |
+| Fratelli e sorelle | 100.000 € | 6% | ✅ |
+| Altri parenti fino al 4° grado, affini in linea retta, affini in linea collaterale fino al 3° grado | nessuna | 6% | ✅ |
+| Altri soggetti | nessuna | 8% | ✅ |
+| Persona con disabilità grave (L. 104/1992, art. 3, c. 3) | 1.500.000 € | aliquota del proprio grado | ✅ |
+
+Fonti:
+- fino al 31/12/2026: art. 7, cc. 1–2, D.Lgs 346/1990, come sostituito dal D.Lgs 139/2024 ([testo pubblicato dall'Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/documents/d/guest/decreto-legislativo-del-18_09_2024-n-139-pdf));
+- dal 1/1/2027: **art. 93, cc. 1–2, D.Lgs 123/2025** ([Normattiva, vigente al 01/01/2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123:1~art93!vig=2027-01-01)), con testo identico;
+- riscontro: [scheda Agenzia delle Entrate «Aliquote e franchigie»](https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposta-di-successione/aliquote-e-franchigie-cittadini).
+
+⚠️ **Divergenza minore da dichiarare.** L'elenco della scheda dell'Agenzia delle Entrate, alla riga del 6% senza franchigia, non nomina gli «affini in linea retta», che la legge include (art. 7, c. 1, lett. c), e art. 93, c. 1, lett. c)). Prevale la legge.
+
+Caso di prova: 1.200.000 € a un figlio → aliquota 4% sull'eccedenza di 1.000.000 €. Le basi sono confermate; il conto si fa alla sosta S2.
+
+Note:
+- Dal 1/1/2025 l'imposta è **autoliquidata** dal contribuente nella dichiarazione di successione (art. 33 D.Lgs 346/1990 come modificato dal D.Lgs 139/2024; [Agenzia delle Entrate, «Come pagare le imposte»](https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-di-successione/imposte-dichsucc-cittadini)). Va in avvertenza: la stima non sostituisce la dichiarazione.
+- Le riduzioni (art. 25 D.Lgs 346/1990, art. 110 D.Lgs 123/2025) e le detrazioni sono fuori ambito, con avvertenza.
+- La franchigia tiene conto delle donazioni già ricevute (coacervo). La regola va letta nel testo vigente prima della S2, per decidere se aggiungere il campo «donazioni già ricevute» o solo un'avvertenza.
+
+### 3.2 Imposte ipotecaria e catastale sugli immobili ereditati
+
+| Voce | Misura ordinaria | Minimo | Prima casa (abitazioni non A/1, A/8, A/9, con requisiti in capo ad almeno un beneficiario) | Stato |
+|---|---|---|---|---|
+| Ipotecaria (trascrizione del certificato di successione) | 2% | 200 € | 200 € fissi | ✅ |
+| Catastale (voltura) | 1% (10 per mille) | 200 € | 200 € fissi | ✅ |
+
+Fonti:
+- fino al 31/12/2026: D.Lgs 347/1990 (tariffa, art. 1, e art. 10), con la nota prima casa introdotta dal D.Lgs 139/2024;
+- dal 1/1/2027: Allegato 2 (tariffa, art. 1, e nota) e articoli sulla voltura e sul minimo (art. 84) del D.Lgs 123/2025 ([Normattiva, Allegato 2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123:3~art1!vig=2027-01-02); [testo GU](https://www.gazzettaufficiale.it/eli/gu/2025/08/12/186/so/29/sg/pdf)). Il numero esatto dell'articolo sulla voltura catastale nel Testo unico va riletto prima della S3, per citarlo in pagina;
+- riscontro: [istruzioni del modello di dichiarazione di successione, Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/documents/d/guest/succ-fascicolo-1), «200 euro per ciascuna» in misura fissa.
+
+Base imponibile: è il valore dichiarato ai fini dell'imposta di successione (art. 72 D.Lgs 123/2025). Per i fabbricati è di norma il valore catastale: rendita rivalutata per moltiplicatore. La utility chiederà il **valore catastale** come campo separato dal valore di mercato. Calcolarlo dalla rendita richiede una tabella di moltiplicatori non ancora verificata: fuori ambito in questa sosta, da decidere.
+
+Fuori ambito: imposta di bollo, tasse ipotecarie e tributi speciali (per esempio 35 € + 30 € per formalità da successione e 55 € per la voltura, Allegato 2, tabella). Solo un'avvertenza.
+
+---
+
+## 4. Decisioni richieste a Marco prima della sosta S2
+
+1. **Quale regime per l'usufrutto.** La utility sarà pubblicata a gennaio 2027, ma il prospetto 2027 (tasso legale 3,40%) non è ancora in GU. Opzioni:
+   a. fermarsi finché il decreto non esce, per regola della specifica: «stop se una fonte ufficiale non si trova»; uscita attesa entro il 31/12/2026;
+   b. costruire solo con il prospetto 2026, con un avviso esplicito «valido per atti e successioni fino al 31/12/2026» e aggiornamento appena esce il decreto.
+2. **Riferimenti di legge in pagina.** Si propone di citare il D.Lgs 123/2025 (in vigore dal 1/1/2027), con il vecchio articolo tra parentesi, come fa lo stesso Testo unico.
+3. **Ambito facoltativo:** valore catastale calcolato dalla rendita, campo «donazioni già ricevute», unioni civili, valorizzazione del diritto di abitazione del coniuge. Ognuna richiede una verifica di fonte in più.
