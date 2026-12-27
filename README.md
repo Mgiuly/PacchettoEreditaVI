@@ -67,3 +67,9 @@ In un iframe la pagina aggiunge la classe `embedded` su `<html>`, che nasconde i
   - bollo e tasse ipotecarie;
   - riduzioni e detrazioni;
   - usufrutto congiuntivo e usufrutto a favore di società.
+
+## Pubblicazione
+
+Pubblicato su GitHub (`Mgiuly/PacchettoEreditaVI`, repository pubblico) con approvazione di Marco del 27/12/2026. La pagina si serve con `https://rawcdn.githack.com/Mgiuly/PacchettoEreditaVI/<hash completo del commit>/pacchetto-eredita.html`, sempre con l'hash e mai con il nome del ramo. A ogni nuovo commit cambia l'indirizzo: va aggiornato lo `src` dell'iframe nella pagina del sito che incorpora l'utility.
+
+Aggiornamento atteso: quando esce in Gazzetta il decreto 2027 dei coefficienti di usufrutto, aggiornare `DATI.usufrutto`, i test e l'avviso in pagina.
