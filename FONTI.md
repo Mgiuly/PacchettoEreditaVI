@@ -219,3 +219,13 @@ Nella utility la voce diventa «coniuge o parte dell'unione civile». ✅ Il con
 ### 5.5 Coniuge separato
 
 [Art. 548 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art548): il coniuge con separazione addebitata ha diritto solo a un assegno vitalizio, se godeva degli alimenti. La utility non lo calcola e lo segnala. ✅
+
+---
+
+## 6. Interpretazioni adottate nel motore (sosta S2, da confermare)
+
+1. **Minimo di 200 € per ipotecaria e catastale.** Si applica alla somma delle imposte proporzionali della dichiarazione, non a ogni immobile. Per ogni immobile con requisiti prima casa si aggiungono 200 € fissi per ciascuna imposta, con la pertinenza contata insieme alla casa. Base: istruzioni al modello di successione dell'Agenzia delle Entrate, righi EF (§3.2), dove la colonna prima casa vale «numero immobili × 200» e il minimo si confronta con l'importo complessivo.
+2. **Art. 571 c. 3 c.c.** In assenza di genitori, gli altri ascendenti prendono insieme la quota che sarebbe spettata a un genitore. La ripartizione tra linea paterna e materna (art. 569) non è calcolata ed è segnalata.
+3. **Art. 582 c.c.** Se l'art. 571, applicato al terzo residuo, dà agli ascendenti meno di 1/4 dell'eredità, gli ascendenti ricevono 1/4 e i fratelli si dividono il restante 1/12 (unilaterali a metà).
+4. **Usufrutto a termine.** Rendita posticipata: valore attuale di n annualità al 2,5%, senza superare il valore dell'usufrutto vitalizio se si indica l'età. Il limite di 30 anni per l'usufrutto a favore di persona giuridica (art. 979 c.c.) non è stato letto e resta fuori ambito.
+5. **Età oltre 99 anni.** Il prospetto ufficiale si ferma a 99: il motore non calcola e lo segnala.

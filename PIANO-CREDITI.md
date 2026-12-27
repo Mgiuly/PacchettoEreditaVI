@@ -5,8 +5,8 @@ Nessun tetto stringente (consumi dei Progetti 1–3: 2.889 su 105.000).
 | Sosta | Stato | Note |
 |---|---|---|
 | Piano | fatto (27/12/2026) | approvato da Marco |
-| S1 — Fonti e tabelle | fatto (27/12/2026), in attesa di OK | FONTI.md; un bloccante (prospetto 2027) |
-| S2 — Calcolo e test | da fare | |
+| S1 — Fonti e tabelle | approvato (27/12/2026) | FONTI.md; un bloccante (prospetto 2027) |
+| S2 — Calcolo e test | fatto (27/12/2026), in attesa di OK | 67 casi in Node, tutti riusciti |
 | S3 — Interfaccia | da fare | |
 | S4 — Pubblicazione | da fare | solo dopo OK |
 
