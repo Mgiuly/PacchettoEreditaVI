@@ -176,3 +176,46 @@ Fuori ambito: imposta di bollo, tasse ipotecarie e tributi speciali (per esempio
    b. costruire solo con il prospetto 2026, con un avviso esplicito «valido per atti e successioni fino al 31/12/2026» e aggiornamento appena esce il decreto.
 2. **Riferimenti di legge in pagina.** Si propone di citare il D.Lgs 123/2025 (in vigore dal 1/1/2027), con il vecchio articolo tra parentesi, come fa lo stesso Testo unico.
 3. **Ambito facoltativo:** valore catastale calcolato dalla rendita, campo «donazioni già ricevute», unioni civili, valorizzazione del diritto di abitazione del coniuge. Ognuna richiede una verifica di fonte in più.
+
+---
+
+## 5. Moduli aggiuntivi approvati da Marco il 27/12/2026 (verifica supplementare)
+
+Decisioni di Marco: prospetto 2026 con avviso e aggiornamento all'uscita del decreto 2027; riferimenti al D.Lgs 123/2025 con il vecchio articolo tra parentesi; tutti e quattro i moduli facoltativi.
+
+### 5.1 Valore catastale dalla rendita (valutazione automatica)
+
+| Tipologia | Rivalutazione | Moltiplicatore | Coefficiente risultante |
+|---|---|---|---|
+| Abitazione con requisiti «prima casa» | rendita +5% | 110 | 115,5 |
+| Gruppo A (escluso A/10) e gruppo C (escluso C/1) | rendita +5% | 120 | 126 |
+| Gruppo B | rendita +5% | 140 | 147 |
+| A/10 e gruppo D | rendita +5% | 60 | 63 |
+| C/1 e gruppo E | rendita +5% | 40,8 | 42,84 |
+| Terreni non edificabili | reddito dominicale +25% | 90 | 112,5 |
+
+Fonte: [Agenzia delle Entrate, circolare 18/E del 29/5/2013, §2.10](https://www.agenziaentrate.gov.it/portale/documents/20143/299195/Circolare+18+29052013_circolare+18e.pdf/1dbba825-b823-f5a9-45eb-9b5b48496d0f). La tabella finale riporta per il gruppo B «176,40» (cioè 1,05 × 168), mentre la tabella dei moltiplicatori, nella stessa pagina, indica B = 140. ⚠️ **Divergenza interna della circolare**: 140 × 1,05 = 147, mentre 176,40 corrisponde a 168 × 1,05, cioè al moltiplicatore 160 + 5% usato per altri fini. Si adotta 140 (moltiplicatore esplicito, «rivalutato del 40%» dal 29/11/2006: 100 × 1,4 = 140) e la divergenza va dichiarata in pagina. Riscontri per abitazioni: [scheda «L'acquisto di una casa: le imposte»](https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte) (× 1,05 × 120) e [«L'acquisto con i benefici prima casa»](https://www.agenziaentrate.gov.it/portale/l-acquisto-con-i-benefici-prima-casa) (× 1,05 × 110). ✅
+Base normativa citata dalla circolare: art. 52, cc. 4–5, D.P.R. 131/1986; L. 662/1996 (rivalutazione 5% e 25%); D.L. 168/2004 (+20%); D.L. 262/2006 (gruppo B +40%). Per la successione il rinvio è all'art. 34, c. 5, D.Lgs 346/1990 (art. 103 D.Lgs 123/2025, numero da rileggere prima della S3). La utility lo presenta come valore minimo non accertabile, non come obbligo: il valore dichiarato resta una scelta del dichiarante.
+
+### 5.2 Donazioni già ricevute
+
+- **Imposta di successione: nessun effetto.** Il coacervo successorio (art. 8, c. 4, D.Lgs 346/1990) è **abrogato** dal D.Lgs 139/2024, art. 1, c. 1, lett. i), n. 3), per le successioni aperte dal 1/1/2025 ([circolare dell'Agenzia delle Entrate sul decreto delegato, §8](https://www.agenziaentrate.gov.it/portale/documents/20143/8410821/Circolare_decreto_delegato_Successioni_Donazioni.pdf)). Il coacervo resta solo tra donazioni (art. 57 D.Lgs 346/1990; art. 134 D.Lgs 123/2025). ⚠️ Il campo, quindi, **non riduce la franchigia** nella stima dell'imposta di successione, e la pagina lo dichiara.
+- **Calcolo civile della riserva: sì.** La disponibile si calcola sulla massa dei beni al tempo della morte, meno i debiti, più la riunione fittizia delle donazioni ([art. 556 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art556), testo invariato dal 1942). Il valore delle donazioni segue gli artt. 747–750 c.c. (non letti: l'utente inserisce il valore, con avvertenza). ✅
+
+### 5.3 Unioni civili
+
+[L. 76/2016, art. 1](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76!vig=2026-12-27):
+- c. 21: alle parti dell'unione civile si applicano, tra gli altri, il capo X del titolo I (legittimari, artt. 536 e segg.) e il titolo II (successioni legittime, artt. 565 e segg.) del libro II del codice civile;
+- c. 20: le norme che usano la parola «coniuge» si applicano anche alle parti dell'unione civile, quindi anche aliquota e franchigia del coniuge.
+
+Nella utility la voce diventa «coniuge o parte dell'unione civile». ✅ Il convivente di fatto (stessa legge, cc. 36 e segg.) non ha diritti successori legittimi e va all'8%. L'esclusione si basa sull'assenza di un rinvio esplicito; si dichiara in avvertenza.
+
+### 5.4 Diritto di abitazione del coniuge
+
+- Spettanza e collocazione: art. 540, c. 2, c.c. (§2.1). Grava sulla disponibile e, se questa non basta, sulla riserva del coniuge e poi su quella dei figli. ✅
+- Valore: come l'usufrutto, cioè valore della casa × saggio legale (minimo 2,5%) × coefficiente dell'età del coniuge. Fonte: art. 48 D.P.R. 131/1986 (art. 51 D.Lgs 123/2025), «usufrutto, uso e abitazione», e art. 14, c. 1, lett. c), D.Lgs 346/1990; riscontro nella tabella delle istruzioni al modello di successione dell'Agenzia delle Entrate (§3.2 sopra), riga «Usufrutto, uso e abitazione». ✅
+- Ambito: la casa deve essere del defunto o in comunione; se è in comunione, l'utente inserisce il valore della quota del defunto. Avvertenza.
+
+### 5.5 Coniuge separato
+
+[Art. 548 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art548): il coniuge con separazione addebitata ha diritto solo a un assegno vitalizio, se godeva degli alimenti. La utility non lo calcola e lo segnala. ✅
