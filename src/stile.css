@@ -59,3 +59,7 @@ td:not(:first-child){white-space:nowrap}
 .cta-pair{gap:var(--space-2);flex-wrap:wrap}.cta-pair .btn{text-decoration:none;color:#fff}
 .results a.btn-outline{background:transparent;border-color:var(--teal);color:var(--teal)}.results a.btn-outline:hover{background:var(--teal);color:#fff}
 @media (prefers-reduced-motion:reduce){.choice{transition:none}}
+.row-imm{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"mod ren" "tip tip" "pc pc" "x x";align-items:start}
+.row-imm .f-mod{grid-area:mod}.row-imm .f-ren{grid-area:ren}.row-imm .f-tip{grid-area:tip}.row-imm .f-pc{grid-area:pc}.row-imm .f-x{grid-area:x}
+.row-imm .field>label{white-space:nowrap}.row-imm .field{margin-top:0}.row-imm .f-pc .choice{min-height:0;padding:0 4px;font-weight:600;font-size:13.5px}.row-imm .f-pc .hint{display:block;margin-top:6px}
+@media (max-width:560px){.row-imm{grid-template-columns:minmax(0,1fr);grid-template-areas:"mod" "ren" "tip" "pc" "x"}.row-imm .field>label{white-space:normal}table.resp td.vuota{display:none}}

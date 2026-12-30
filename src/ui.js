@@ -170,12 +170,12 @@
     $('i-ben').appendChild(d);
   }
   function addImm() {
-    var i = ++ni, d = document.createElement('div'); d.className = 'row'; d.dataset.i = i;
-    d.innerHTML = '<div class="field"><label for="m-mod' + i + '">Come indichi il valore</label><select id="m-mod' + i + '"><option value="ren">Dalla rendita catastale</option><option value="val">Valore già calcolato</option></select></div>' +
-      '<div class="field"><label for="m-tip' + i + '">Categoria</label><select id="m-tip' + i + '">' + opz(MOL, 'primaCasa') + '</select><span class="hint">Con la spunta prima casa si usa il moltiplicatore 110.</span></div>' +
-      '<div class="field"><label for="m-ren' + i + '">Rendita o reddito dominicale (euro)</label><input type="number" id="m-ren' + i + '" min="0" step="0.01" inputmode="decimal"></div>' +
-      '<label class="choice"><input type="checkbox" id="m-pc' + i + '"> Prima casa per almeno un erede (non A/1, A/8, A/9)</label>' +
-      '<button type="button" class="btn-x" aria-label="Rimuovi immobile">Rimuovi</button>';
+    var i = ++ni, d = document.createElement('div'); d.className = 'row row-imm'; d.dataset.i = i;
+    d.innerHTML = '<div class="field f-mod"><label for="m-mod' + i + '">Come indichi il valore</label><select id="m-mod' + i + '"><option value="ren">Dalla rendita catastale</option><option value="val">Valore già calcolato</option></select></div>' +
+      '<div class="field f-ren"><label for="m-ren' + i + '">Rendita o reddito dominicale (euro)</label><input type="number" id="m-ren' + i + '" min="0" step="0.01" inputmode="decimal"></div>' +
+      '<div class="field f-tip"><label for="m-tip' + i + '">Categoria</label><select id="m-tip' + i + '">' + opz(MOL, 'primaCasa') + '</select></div>' +
+      '<div class="field f-pc"><label class="choice"><input type="checkbox" id="m-pc' + i + '"> Prima casa per almeno un erede (non A/1, A/8, A/9)</label><span class="hint">Con la spunta prima casa si usa il moltiplicatore 110.</span></div>' +
+      '<div class="f-x"><button type="button" class="btn-x" aria-label="Rimuovi immobile">Rimuovi</button></div>';
     var mod = d.querySelector('#m-mod' + i), lab = d.querySelector('label[for=m-ren' + i + ']'), tip = d.querySelector('#m-tip' + i);
     mod.addEventListener('change', function () { var v = mod.value === 'val'; tip.parentNode.hidden = v; lab.textContent = v ? 'Valore imponibile (euro)' : 'Rendita o reddito dominicale (euro)'; });
     d.querySelector('.btn-x').addEventListener('click', function () { d.remove(); });
@@ -214,8 +214,8 @@
         var det = x.viaRen ? '<small>' + esc(MOL[x.tip].etichetta) + ': ' + x.det.rendita.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' × ' + (1 + x.det.rivalutazione).toLocaleString('it-IT') + ' × ' + x.det.moltiplicatore.toLocaleString('it-IT') + '</small>' : '';
         h.push('<tr><td>Immobile ' + (k + 1) + det + '</td><td data-label="Valore imponibile">' + eur(x.valoreCatastale) + '</td><td data-label="Regime">' + (x.primaCasa ? 'Prima casa: 200 € + 200 €' : 'Proporzionale 2% + 1%') + '</td></tr>');
       });
-      h.push('<tr><td>Imposta ipotecaria</td><td colspan="2" data-label="Importo">' + eur(ic.ipotecaria) + '</td></tr><tr><td>Imposta catastale</td><td colspan="2" data-label="Importo">' + eur(ic.catastale) + '</td></tr>');
-      h.push('<tr class="strong"><td>Totale</td><td colspan="2" data-label="Importo">' + eur(ic.totale) + '</td></tr></tbody></table></div>');
+      h.push('<tr><td>Imposta ipotecaria</td><td data-label="Importo">' + eur(ic.ipotecaria) + '</td><td class="vuota"></td></tr><tr><td>Imposta catastale</td><td data-label="Importo">' + eur(ic.catastale) + '</td><td class="vuota"></td></tr>');
+      h.push('<tr class="strong"><td>Totale</td><td data-label="Importo">' + eur(ic.totale) + '</td><td class="vuota"></td></tr></tbody></table></div>');
       h.push('<p class="sheet-note">Il minimo di 200 € per imposta si applica al totale proporzionale della successione; per ogni immobile prima casa (con le pertinenze) si aggiungono 200 € fissi per imposta. ' + esc(FONTI.cat) + '</p>');
     }
     mostra($('r-imp'), h.join('') + CHIUSURA('<li>Il valore di ciascun beneficiario è al netto di debiti e oneri. Per gli immobili si usa di norma il valore catastale: non è sottoposto a rettifica se dichiarato almeno pari a rendita rivalutata × moltiplicatore (art. 309 c. 6 D.Lgs 141/2026, già art. 34 c. 5 D.Lgs 346/1990).</li><li>Le donazioni ricevute in vita non riducono la franchigia della successione: il coacervo successorio è abrogato dal 2025 (D.Lgs 139/2024).</li><li>Escluse: imposta di bollo, tasse ipotecarie, tributi speciali catastali, riduzioni e detrazioni (art. 110 D.Lgs 123/2025) e beni esenti.</li><li>Parte dell’unione civile: stessa aliquota e franchigia del coniuge (L. 76/2016, art. 1 c. 20). Convivente di fatto: 8% senza franchigia.</li>'));
