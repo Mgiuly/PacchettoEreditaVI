@@ -738,7 +738,7 @@ var Motore = (function () {
       h.push('<p class="sheet-note">Il minimo di 200 € per imposta si applica al totale proporzionale della successione; per ogni immobile prima casa (con le pertinenze) si aggiungono 200 € fissi per imposta. ' + esc(FONTI.cat) + '</p>');
     }
     mostra($('r-imp'), h.join('') + CHIUSURA('<li>Il valore di ciascun beneficiario è al netto di debiti e oneri. Per gli immobili si usa di norma il valore catastale: non è sottoposto a rettifica se dichiarato almeno pari a rendita rivalutata × moltiplicatore (art. 309 c. 6 D.Lgs 141/2026, già art. 34 c. 5 D.Lgs 346/1990).</li><li>Le donazioni ricevute in vita non riducono la franchigia della successione: il coacervo successorio è abrogato dal 2025 (D.Lgs 139/2024).</li><li>Escluse: imposta di bollo, tasse ipotecarie, tributi speciali catastali, riduzioni e detrazioni (art. 110 D.Lgs 123/2025) e beni esenti.</li><li>Parte dell’unione civile: stessa aliquota e franchigia del coniuge (L. 76/2016, art. 1 c. 20). Convivente di fatto: 8% senza franchigia.</li>'));
-    if (window.GBMotion) GBMotion.animateNumber($('tot-imp'), Math.round(t.totale + ic.totale), { format: eur });
+    if (window.GBMotion) GBMotion.animateNumber($('tot-imp'), Math.round(t.totale + ic.totale), { format: eur, duration: 1400 });
   });
 
   // ---------- altezza per l'iframe ----------
