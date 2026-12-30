@@ -1,6 +1,6 @@
 /* Regole specifiche del Pacchetto eredità (in coda al foglio di stile comune copiato da 02-vendere-o-affittare). */
 .tabs{display:flex;flex-wrap:wrap;gap:var(--space-1);justify-content:center;margin:0 0 var(--space-4)}
-.tab{font-family:var(--font-display);font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--text);background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius-pill);padding:10px 20px;min-height:44px;cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out),color .2s var(--ease-out);touch-action:manipulation}
+.tab{font-family:var(--font-display);font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--text);background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius-pill);padding:10px 20px;min-height:44px;cursor:pointer;transition:background-color .2s var(--ease-premium),border-color .2s var(--ease-premium),color .2s var(--ease-premium);touch-action:manipulation}
 .tab:hover{border-color:rgba(255,255,255,.6)}
 .tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 .sub-tabs{grid-column:1/-1}
@@ -55,3 +55,7 @@ td:not(:first-child){white-space:nowrap}
 .results.reveal{animation-duration:.3s}
 .print-only.sheet-note{margin-top:var(--space-3)}
 @media (prefers-reduced-motion:reduce){.tab{transition:none}}
+
+.cta-pair{gap:var(--space-2);flex-wrap:wrap}.cta-pair .btn{text-decoration:none;color:#fff}
+.results a.btn-outline{background:transparent;border-color:var(--teal);color:var(--teal)}.results a.btn-outline:hover{background:var(--teal);color:#fff}
+@media (prefers-reduced-motion:reduce){.choice{transition:none}}

@@ -26,6 +26,8 @@
       '<li>Calcolo indicativo: non è un parere legale o fiscale. Per la pratica serve un professionista (notaio).</li>' +
       '<li>La dichiarazione di successione è un adempimento separato; dal 2025 l’imposta si autoliquida nella dichiarazione.</li></ul>' +
       '<div class="actions no-print"><button type="button" class="btn btn-primary js-stampa">Stampa o salva in PDF</button></div>' +
+      '<div class="actions cta-pair no-print"><a class="btn btn-primary" href="https://cal.com/marco-giuliato-rhqsn0/valutazione-riservata" target="_top" rel="noopener">Chiedi una valutazione riservata</a>' +
+      '<a class="btn btn-outline" href="https://wa.me/390444525447?text=Buongiorno%2C%20ho%20usato%20lo%20strumento%20%C2%ABPacchetto%20eredit%C3%A0%C2%BB%20sul%20vostro%20sito%20e%20vorrei%20parlarne." target="_top" rel="noopener">Scrivici su WhatsApp</a></div>' +
       '<p class="print-only sheet-note">Stampato il ' + oggi + ' · Utility Giuliato&amp;Battistin «Eredità e nuda proprietà» · dati verificati il ' + V + ' · ' + esc(location.href.split('#')[0]) + '</p>';
   };
   function mostra(sec, html) {
@@ -202,7 +204,7 @@
     var h = ['<p class="kicker">Stima delle imposte</p><div class="split">',
       '<div><span class="sheet-note">Imposta di successione</span><span class="big">' + eur(t.totale) + '</span></div>',
       '<div><span class="sheet-note">Ipotecaria e catastale</span><span class="big">' + eur(ic.totale) + '</span></div>',
-      '<div><span class="sheet-note">Totale stimato</span><span class="big">' + eur(t.totale + ic.totale) + '</span></div></div>',
+      '<div><span class="sheet-note">Totale stimato</span><span class="big" id="tot-imp">' + eur(t.totale + ic.totale) + '</span></div></div>',
       '<h2>Imposta di successione per beneficiario</h2><div class="tbl-wrap"><table class="resp"><thead><tr><th>Beneficiario</th><th>Valore</th><th>Franchigia</th><th>Aliquota</th><th>Imposta</th></tr></thead><tbody>'];
     t.righe.forEach(function (r, k) { h.push('<tr><td>' + esc(r.nome || 'Beneficiario ' + (k + 1)) + '<small>' + esc(r.categoria) + '</small></td><td data-label="Valore">' + eur(r.valore) + '</td><td data-label="Franchigia">' + (r.franchigia ? eur(r.franchigia) : 'nessuna') + '</td><td data-label="Aliquota">' + pct(r.aliquota, 0) + '</td><td data-label="Imposta">' + eur(r.imposta) + '</td></tr>'); });
     h.push('</tbody></table></div><p class="sheet-note">' + esc(FONTI.imp) + '</p>');
@@ -217,6 +219,7 @@
       h.push('<p class="sheet-note">Il minimo di 200 € per imposta si applica al totale proporzionale della successione; per ogni immobile prima casa (con le pertinenze) si aggiungono 200 € fissi per imposta. ' + esc(FONTI.cat) + '</p>');
     }
     mostra($('r-imp'), h.join('') + CHIUSURA('<li>Il valore di ciascun beneficiario è al netto di debiti e oneri. Per gli immobili si usa di norma il valore catastale: non è sottoposto a rettifica se dichiarato almeno pari a rendita rivalutata × moltiplicatore (art. 309 c. 6 D.Lgs 141/2026, già art. 34 c. 5 D.Lgs 346/1990).</li><li>Le donazioni ricevute in vita non riducono la franchigia della successione: il coacervo successorio è abrogato dal 2025 (D.Lgs 139/2024).</li><li>Escluse: imposta di bollo, tasse ipotecarie, tributi speciali catastali, riduzioni e detrazioni (art. 110 D.Lgs 123/2025) e beni esenti.</li><li>Parte dell’unione civile: stessa aliquota e franchigia del coniuge (L. 76/2016, art. 1 c. 20). Convivente di fatto: 8% senza franchigia.</li>'));
+    if (window.GBMotion) GBMotion.animateNumber($('tot-imp'), Math.round(t.totale + ic.totale), { format: eur });
   });
 
   // ---------- altezza per l'iframe ----------
