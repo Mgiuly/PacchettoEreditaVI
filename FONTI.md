@@ -1,6 +1,6 @@
 # FONTI — Progetto 4, Pacchetto eredità e nuda proprietà
 
-Sosta S1. Data di verifica di tutte le voci: **27 dicembre 2026**. Solo fonti ufficiali: Gazzetta Ufficiale (GU), Normattiva, Agenzia delle Entrate, Camera e Senato. I siti di terzi sono citati solo come riscontro, mai come fonte da trascrivere.
+Sosta S1. Data di verifica di tutte le voci: **27 dicembre 2026**; usufrutto e coefficienti 2027 (§1.1 e §1.3): **31 dicembre 2026**. Solo fonti ufficiali: Gazzetta Ufficiale (GU), Normattiva, Agenzia delle Entrate, Camera e Senato. I siti di terzi sono citati solo come riscontro, mai come fonte da trascrivere.
 
 Legenda: ✅ verificato su fonte ufficiale · ⚠️ divergenza o correzione della specifica · ⛔ bloccante, fonte ufficiale non ancora disponibile.
 
@@ -14,7 +14,7 @@ Legenda: ✅ verificato su fonte ufficiale · ⚠️ divergenza o correzione del
 | Coefficienti 2026 aggiornati per effetto del D.Lgs 139/2024 | Confermato: prospetto al 2,5% (Allegato 1 D.Lgs 139/2024), richiamato dal DM 24/12/2025, valido per il 2026. | ✅ |
 | D.Lgs 123/2025 vigente dal 1° gennaio 2026 | Applicazione **rinviata al 1° gennaio 2027** dal D.L. 200/2025, art. 4, c. 5, che ha modificato l'art. 205 del Testo unico. Fino al 31/12/2026 restano vigenti D.P.R. 131/1986, D.Lgs 346/1990 e D.Lgs 347/1990. | ⚠️ |
 | L. 55/2024 come possibile riforma delle quote | La L. 15 aprile 2024, n. 55 riguarda le **professioni pedagogiche ed educative**. Non tocca le successioni ed è **fuori dalla base normativa**. Su Normattiva gli artt. 536–586 c.c. non risultano modificati dopo il 2014. | ⚠️ |
-| Tasso legale 2027 | **3,40%** dal 1° gennaio 2027 (DM MEF 14/12/2026, GU n. 291 del 15/12/2026). Supera la soglia del 2,5%, quindi i coefficienti vanno riaggiornati con un nuovo decreto. | ⛔ vedi §1.3 |
+| Tasso legale 2027 | **3,40%** dal 1° gennaio 2027 (DM MEF 14/12/2026, GU n. 291 del 15/12/2026). Supera la soglia del 2,5%: i coefficienti sono riaggiornati dal decreto MEF 24/12/2026. | ✅ vedi §1.3 |
 
 ---
 
@@ -34,11 +34,11 @@ Riscontro: la tabella degli interessi legali della [CCIAA di Vicenza](https://vi
 - **Soglia minima.** Ai fini fiscali non si può assumere un saggio inferiore al 2,5%. Fonti: art. 46, c. 5-ter, D.P.R. 131/1986 e art. 17, c. 1-ter, D.Lgs 346/1990, introdotti dal D.Lgs 139/2024, vigenti fino al 31/12/2026. Dal 2027 la regola è all'**art. 102, c. 3**, e all'art. 50 del D.Lgs 123/2025 ([Normattiva, art. 102 vigente al 01/01/2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123:1~art102!vig=2027-01-01)). ✅
 - **Usufrutto vitalizio.** L'annualità è il valore della piena proprietà moltiplicato per il saggio legale. Il valore dell'usufrutto è l'annualità moltiplicata per il coefficiente dell'età dell'usufruttuario. La nuda proprietà è la piena proprietà meno l'usufrutto. Fonti: art. 48 D.P.R. 131/1986 e art. 14, c. 1, lett. c), D.Lgs 346/1990, citati testualmente nel preambolo del [DM 24/12/2025](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2025-12-31&atto.codiceRedazionale=25A07054&atto.tipoProvvedimento=DECRETO). Dal 2027 la stessa regola è agli artt. 50–51 del D.Lgs 123/2025. ✅
 - **Usufrutto a termine.** Valore attuale dell'annualità al saggio legale (non sotto il 2,5%), per la durata. Se è prevista la cessazione per morte, il valore non può superare quello dell'usufrutto vitalizio. Fonti: art. 46, c. 2, lett. b), e c. 4, D.P.R. 131/1986; dal 2027 art. 50, c. 2, lett. b), e c. 4, D.Lgs 123/2025 (testo nel [supplemento ordinario della GU n. 186/2025](https://www.gazzettaufficiale.it/eli/gu/2025/08/12/186/so/29/sg/pdf)). ✅ Formula attuariale da fissare alla sosta S2 (rendita posticipata), con il testo di legge alla mano.
-- **Rendita perpetua.** Il multiplo è fissato a 40 volte l'annualità per il 2026 (DM 24/12/2025, art. 1, cc. 1–2). Non serve alla utility: annotato solo per completezza.
+- **Rendita perpetua.** Il multiplo è fissato a 40 volte l'annualità per il 2026 (DM 24/12/2025, art. 1, cc. 1–2) e a **29,41** dal 1/1/2027 (decreto MEF 24/12/2026, art. 1, c. 1). Non serve alla utility: annotato solo per completezza.
 
 ### 1.3 Prospetto dei coefficienti
 
-**Valido per atti e successioni dal 1/1/2025 al 31/12/2026** (saggio di riferimento 2,5%):
+**Regime precedente, valido per atti e successioni dal 1/1/2025 al 31/12/2026** (saggio di riferimento 2,5%; resta solo nei casi di prova):
 
 | Età dell'usufruttuario (anni compiuti) | Coefficiente |
 |---|---|
@@ -70,7 +70,34 @@ Riscontro non ufficiale: [CNN Notizie del Notariato, 2/1/2026](https://cnnnotizi
 
 ⚠️ **Divergenza da dichiarare.** La pagina Normattiva del prospetto allegato al D.P.R. 131/1986 ([link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131:4~art1!vig=2026-12-23)) mostra ancora una tabella «calcolata al saggio di interesse del 3 per cento» (per esempio 64–66 anni = 16,00), indicata come «in vigore dal 13-1-2024 al 31-12-2026». Contraddice il DM 24/12/2025 e l'Allegato 1 del D.Lgs 139/2024, che per le stesse età danno 20. Prevalgono i due atti in GU, perché il prospetto vigente è sostituito dal decreto ministeriale e Normattiva non ne ha recepito l'aggiornamento. La tabella al 3% non sarà usata, e la divergenza va nel README.
 
-⛔ **Bloccante: prospetto per il 2027.** Con il tasso legale al 3,40% il MEF deve pubblicare in GU un nuovo prospetto entro il 31/12/2026, con efficacia dal 1/1/2027 (art. 46, c. 5-bis, D.P.R. 131/1986; art. 102, c. 2, D.Lgs 123/2025). Al 27/12/2026 **non risulta pubblicato**: cercato in GU e nei comunicati, senza esito. Le stime circolate (per esempio il multiplo 29,41 = 1/3,4%) vengono da siti di terzi e **non saranno trascritte**.
+✅ **Prospetto per il 2027, in uso nella utility** (saggio 3,40%, multiplo delle rendite perpetue 29,41). Verificato il **31 dicembre 2026**. Vale per gli atti formati, le successioni aperte e le donazioni fatte dal 1/1/2027:
+
+| Età dell'usufruttuario (anni compiuti) | Coefficiente |
+|---|---|
+| 0–20 | 27,94 |
+| 21–30 | 26,47 |
+| 31–40 | 25,00 |
+| 41–45 | 23,52 |
+| 46–50 | 22,05 |
+| 51–53 | 20,58 |
+| 54–56 | 19,11 |
+| 57–60 | 17,64 |
+| 61–63 | 16,17 |
+| 64–66 | 14,70 |
+| 67–69 | 13,23 |
+| 70–72 | 11,76 |
+| 73–75 | 10,29 |
+| 76–78 | 8,82 |
+| 79–82 | 7,35 |
+| 83–86 | 5,88 |
+| 87–92 | 4,41 |
+| 93–99 | 2,94 |
+
+Due atti:
+1. DM MEF 14/12/2026, GU n. 291 del 15/12/2026: saggio legale al 3,40% dal 1/1/2027 (§1.1). ✅
+2. Decreto del Direttore generale delle Finanze di concerto con il Ragioniere generale dello Stato, 24/12/2026 (prot. Dipartimento delle Finanze 84880/2026): [testo](https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/Varie/Decreto_del_Ministero_diritti_di_usufrutto_e_delle_rendite_o_pensioni_versione_2027_16.12.2026_SAGGIO_340_signed.pdf) e [allegato con il prospetto](https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/Varie/16.12_allegato_al_decreto.pdf), pubblicati il 28/12/2026 sul sito del Dipartimento delle Finanze. Art. 1: multiplo 29,41 e nuovo prospetto dell'Allegato 4 al D.Lgs 123/2025. Art. 2: decorrenza 1/1/2027. ✅
+
+⚠️ Al 31/12/2026 il decreto del 24/12/2026 è **in corso di pubblicazione in Gazzetta Ufficiale**: numero e data della GU sono da aggiungere all'uscita.
 
 ### 1.4 Ambito: valore fiscale e valore di mercato
 
@@ -181,7 +208,7 @@ Fuori ambito: imposta di bollo, tasse ipotecarie e tributi speciali (per esempio
 
 ## 5. Moduli aggiuntivi approvati da Marco il 27/12/2026 (verifica supplementare)
 
-Decisioni di Marco: prospetto 2026 con avviso e aggiornamento all'uscita del decreto 2027; riferimenti al D.Lgs 123/2025 con il vecchio articolo tra parentesi; tutti e quattro i moduli facoltativi.
+Decisioni di Marco: prospetto 2026 con avviso e aggiornamento all'uscita del decreto 2027 (fatto il 31/12/2026, §1.3); riferimenti al D.Lgs 123/2025 con il vecchio articolo tra parentesi; tutti e quattro i moduli facoltativi.
 
 ### 5.1 Valore catastale dalla rendita (valutazione automatica)
 
@@ -227,7 +254,7 @@ Nella utility la voce diventa «coniuge o parte dell'unione civile». ✅ Il con
 1. **Minimo di 200 € per ipotecaria e catastale.** Si applica alla somma delle imposte proporzionali della dichiarazione, non a ogni immobile. Per ogni immobile con requisiti prima casa si aggiungono 200 € fissi per ciascuna imposta, con la pertinenza contata insieme alla casa. Base: istruzioni al modello di successione dell'Agenzia delle Entrate, righi EF (§3.2), dove la colonna prima casa vale «numero immobili × 200» e il minimo si confronta con l'importo complessivo.
 2. **Art. 571 c. 3 c.c.** In assenza di genitori, gli altri ascendenti prendono insieme la quota che sarebbe spettata a un genitore. La ripartizione tra linea paterna e materna (art. 569) non è calcolata ed è segnalata.
 3. **Art. 582 c.c.** Se l'art. 571, applicato al terzo residuo, dà agli ascendenti meno di 1/4 dell'eredità, gli ascendenti ricevono 1/4 e i fratelli si dividono il restante 1/12 (unilaterali a metà).
-4. **Usufrutto a termine.** Rendita posticipata: valore attuale di n annualità al 2,5%, senza superare il valore dell'usufrutto vitalizio se si indica l'età. Il limite di 30 anni per l'usufrutto a favore di persona giuridica (art. 979 c.c.) non è stato letto e resta fuori ambito.
+4. **Usufrutto a termine.** Rendita posticipata: valore attuale di n annualità al saggio fiscale (3,40% dal 2027, 2,5% fino al 2026), senza superare il valore dell'usufrutto vitalizio se si indica l'età. Il limite di 30 anni per l'usufrutto a favore di persona giuridica (art. 979 c.c.) non è stato letto e resta fuori ambito.
 5. **Età oltre 99 anni.** Il prospetto ufficiale si ferma a 99: il motore non calcola e lo segnala.
 
 ---

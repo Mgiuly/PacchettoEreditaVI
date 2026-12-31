@@ -1,11 +1,18 @@
-// Casi di accettazione. Valori attesi calcolati a mano dalle tabelle trascritte in FONTI.md (verifica 27/12/2026).
+// Casi di accettazione. Valori attesi calcolati a mano dalle tabelle trascritte in FONTI.md (verifica 27/12/2026; usufrutto 2027: 31/12/2026).
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const M = require('../src/motore.js');
+// Il motore ha un solo regime corrente (2027). I casi 2026 restano come storia: girano con i dati del regime precedente, sotto.
+const DATI = require('../src/dati.js');
+const R2027 = DATI.usufrutto;
+const R2026 = { tassoLegale: 0.016, saggioMinimo: 0.025, coefficienti: [
+  [0, 20, 38], [21, 30, 36], [31, 40, 34], [41, 45, 32], [46, 50, 30], [51, 53, 28], [54, 56, 26], [57, 60, 24], [61, 63, 22],
+  [64, 66, 20], [67, 69, 18], [70, 72, 16], [73, 75, 14], [76, 78, 12], [79, 82, 10], [83, 86, 8], [87, 92, 6], [93, 99, 4]] };
 let ok = 0, ko = 0;
 const is = (nome, got, exp) => { if (JSON.stringify(got) === JSON.stringify(exp)) ok++; else { ko++; console.log('KO', nome, 'atteso', exp, 'ottenuto', got); } };
 
-// ---------- 1. Usufrutto (prospetto al 2,5%, valido fino al 31/12/2026) ----------
+// ---------- 1. Usufrutto, REGIME PRECEDENTE (prospetto al 2,5%, valido fino al 31/12/2026) ----------
+DATI.usufrutto = R2026;
 is('saggio fiscale 2026 = minimo 2,5% (tasso legale 1,6%)', M.saggio(), 0.025);
 // Caso della specifica: 65 anni, 300.000 € → fascia 64–66, coeff. 20; annualità 300.000 × 2,5% = 7.500; usufrutto 7.500 × 20 = 150.000
 let u = M.usufruttoVitalizio(300000, 65);
@@ -22,6 +29,24 @@ is('100 anni fuori prospetto', !!M.usufruttoVitalizio(300000, 100).errore, true)
 u = M.usufruttoTermine(300000, 10); is('termine 10 anni', u.usufrutto, 65640); is('termine 10 anni nuda', u.nuda, 234360);
 // Stesso termine con usufruttuario di 90 anni: limite vitalizio 7.500 × 6 = 45.000
 is('termine limitato dal vitalizio', M.usufruttoTermine(300000, 10, 90).usufrutto, 45000);
+DATI.usufrutto = R2027;
+
+// ---------- 1-bis. Usufrutto, REGIME 2027 (saggio 3,40%, decreto MEF 24/12/2026, dal 1/1/2027) ----------
+is('2027 saggio fiscale = tasso legale 3,40%', M.saggio(), 0.034);
+// 65 anni, 300.000 € → annualità 300.000 × 3,40% = 10.200; usufrutto 10.200 × 14,70 = 149.940; nuda 150.060
+u = M.usufruttoVitalizio(300000, 65);
+is('2027 65 anni coeff', u.coefficiente, 14.7); is('2027 65 anni usufrutto', u.usufrutto, 149940); is('2027 65 anni nuda', u.nuda, 150060);
+// 85 anni su 200.000: 6.800 × 5,88 = 39.984; nuda 160.016
+u = M.usufruttoVitalizio(200000, 85); is('2027 85 anni usufrutto', u.usufrutto, 39984); is('2027 85 anni nuda', u.nuda, 160016);
+// estremi di tutte le 18 fasce del prospetto
+[[0, 20, 27.94], [21, 30, 26.47], [31, 40, 25], [41, 45, 23.52], [46, 50, 22.05], [51, 53, 20.58], [54, 56, 19.11], [57, 60, 17.64], [61, 63, 16.17],
+  [64, 66, 14.7], [67, 69, 13.23], [70, 72, 11.76], [73, 75, 10.29], [76, 78, 8.82], [79, 82, 7.35], [83, 86, 5.88], [87, 92, 4.41], [93, 99, 2.94]]
+  .forEach(([da, a, c]) => is(`2027 fascia ${da}–${a}`, [M.coefficiente(da).coefficiente, M.coefficiente(a).coefficiente], [c, c]));
+is('2027 100 anni fuori prospetto', !!M.usufruttoVitalizio(300000, 100).errore, true);
+// A termine 10 anni su 300.000: 10.200 × (1 − 1,034^−10) / 0,034 = 10.200 × 8,358682 = 85.258,56 → 85.259; nuda 214.741
+u = M.usufruttoTermine(300000, 10); is('2027 termine 10 anni', u.usufrutto, 85259); is('2027 termine 10 anni nuda', u.nuda, 214741);
+// Stesso termine con usufruttuario di 90 anni: limite vitalizio 10.200 × 4,41 = 44.982
+is('2027 termine limitato dal vitalizio', M.usufruttoTermine(300000, 10, 90).usufrutto, 44982);
 
 // ---------- 2a. Riserva e disponibile ----------
 let r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 400000 });
@@ -39,12 +64,20 @@ r = M.riserva({ figli: 1, ascendenti: true }, {}); is('ascendenti esclusi dai fi
 // Riunione fittizia (art. 556): 500.000 − 50.000 + 150.000 = 600.000
 r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 500000, debiti: 50000, donazioni: 150000 });
 is('riunione fittizia asse', r.asse, 600000); is('riunione fittizia disponibile', r.importi.disponibile, 150000);
-// Abitazione: casa 200.000, coniuge 75 anni → 5.000 × 14 = 70.000 sulla disponibile (100.000) → residua 30.000
+// Abitazione, REGIME PRECEDENTE (2026): casa 200.000, coniuge 75 anni → 5.000 × 14 = 70.000 sulla disponibile (100.000) → residua 30.000
+DATI.usufrutto = R2026;
 r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 400000 }, { valoreCasa: 200000, etaConiuge: 75 });
 is('abitazione valore', r.abitazione.valore, 70000); is('abitazione residua', r.abitazione.disponibileResidua, 30000);
 // Casa 400.000, coniuge 50 anni → 10.000 × 30 = 300.000: 100.000 disponibile + 100.000 riserva coniuge + 100.000 riserva figli
 r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 400000 }, { valoreCasa: 400000, etaConiuge: 50 });
 is('abitazione oltre disponibile', r.abitazione.gravaSu, { disponibile: 100000, coniuge: 100000, figli: 100000 });
+DATI.usufrutto = R2027;
+// Abitazione 2027: casa 200.000, coniuge 75 anni → 6.800 × 10,29 = 69.972 sulla disponibile (100.000) → residua 30.028
+r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 400000 }, { valoreCasa: 200000, etaConiuge: 75 });
+is('2027 abitazione valore', r.abitazione.valore, 69972); is('2027 abitazione residua', r.abitazione.disponibileResidua, 30028);
+// Casa 400.000, coniuge 50 anni → 13.600 × 22,05 = 299.880: 100.000 disponibile + 100.000 riserva coniuge + 99.880 riserva figli
+r = M.riserva({ coniuge: true, figli: 2 }, { relictum: 400000 }, { valoreCasa: 400000, etaConiuge: 50 });
+is('2027 abitazione oltre disponibile', r.abitazione.gravaSu, { disponibile: 100000, coniuge: 100000, figli: 99880 });
 
 // ---------- 2b. Senza testamento ----------
 const st = (s, a = 1200000) => M.senzaTestamento(s, a);

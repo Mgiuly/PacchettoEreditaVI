@@ -44,7 +44,7 @@ await ev(click('input[name=q-modo][value=st]') + set('q-fig', 0) + set('q-gen', 
 const r2b = await ev(testo('#r-quo'));
 await shot('2-senza-testamento-1280', 1280);
 // Modulo 3
-await ev(click('#t-imp') + set('b-val1', 1200000) + set('m-ren1', 900) + click('#i-addben') + set('b-cat2', 'fratelli') + set('b-val2', 150000) + click('#f-imp .btn-calc')); await sleep(600);
+await ev(click('#t-imp') + set('b-val1', 1200000) + set('m-ren1', 900) + click('#i-addben') + set('b-cat2', 'fratelli') + set('b-val2', 150000) + click('#f-imp .btn-calc')); await sleep(1800); // oltre l'animazione del totale
 const r3 = await ev(testo('#r-imp'));
 for (const w of [1280, 390]) await shot(`3-imposte-${w}`, w);
 // Stampa del modulo 3

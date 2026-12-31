@@ -4,16 +4,17 @@ var DATI = {
   verificatoIl: '27/12/2026',
 
   usufrutto: {
-    validita: 'Atti, successioni e donazioni dal 1/1/2025 al 31/12/2026',
-    avviso: 'Dal 1/1/2027 il tasso legale è 3,40% (DM MEF 14/12/2026): il nuovo prospetto dei coefficienti non è ancora pubblicato in Gazzetta Ufficiale al 27/12/2026. I valori qui sotto valgono fino al 31/12/2026 e saranno aggiornati all’uscita del decreto.',
-    tassoLegale: 0.016,          // DM MEF 10/12/2025, GU n. 289 del 13/12/2025
+    verificatoIl: '31/12/2026',
+    validita: 'Atti, successioni e donazioni dal 1/1/2027',
+    avviso: 'Dal 1/1/2027 il tasso legale è 3,40% (DM MEF 14/12/2026). Il nuovo prospetto dei coefficienti è nel decreto MEF 24/12/2026, pubblicato sul sito del Dipartimento delle Finanze e in corso di pubblicazione in Gazzetta Ufficiale al 31/12/2026. Per gli atti formati e le successioni aperte fino al 31/12/2026 vale il prospetto precedente.',
+    tassoLegale: 0.034,          // DM MEF 14/12/2026, GU n. 291 del 15/12/2026
     saggioMinimo: 0.025,         // D.Lgs 123/2025 art. 102 c. 3 e art. 50 (già art. 46 c. 5-ter D.P.R. 131/1986; art. 17 c. 1-ter D.Lgs 346/1990)
-    fonte: 'Allegato 1 D.Lgs 139/2024 (GU n. 231 del 2/10/2024), richiamato dal DM MEF 24/12/2025 (GU n. 302 del 31/12/2025) per il 2026; stesso prospetto in D.Lgs 123/2025, Allegato 4',
+    fonte: 'decreto MEF 24/12/2026 (sito del Dipartimento delle Finanze, in corso di pubblicazione in Gazzetta Ufficiale), che adegua il prospetto dell’Allegato 4 al D.Lgs 123/2025 per atti e successioni dal 1/1/2027',
     // [età minima, età massima, coefficiente]
     coefficienti: [
-      [0, 20, 38], [21, 30, 36], [31, 40, 34], [41, 45, 32], [46, 50, 30], [51, 53, 28],
-      [54, 56, 26], [57, 60, 24], [61, 63, 22], [64, 66, 20], [67, 69, 18], [70, 72, 16],
-      [73, 75, 14], [76, 78, 12], [79, 82, 10], [83, 86, 8], [87, 92, 6], [93, 99, 4]
+      [0, 20, 27.94], [21, 30, 26.47], [31, 40, 25.00], [41, 45, 23.52], [46, 50, 22.05], [51, 53, 20.58],
+      [54, 56, 19.11], [57, 60, 17.64], [61, 63, 16.17], [64, 66, 14.70], [67, 69, 13.23], [70, 72, 11.76],
+      [73, 75, 10.29], [76, 78, 8.82], [79, 82, 7.35], [83, 86, 5.88], [87, 92, 4.41], [93, 99, 2.94]
     ]
   },
 

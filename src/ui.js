@@ -4,6 +4,7 @@
   var fmt = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0, useGrouping: 'always' });
   var eur = function (x) { return fmt.format(Math.round(x)) + '\u00a0€'; };
   var pct = function (x, d) { return (x * 100).toLocaleString('it-IT', { maximumFractionDigits: d === undefined ? 1 : d }) + '%'; };
+  var dec = function (x) { return x.toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var n = function (id) { var v = $(id).value.trim(); return v === '' ? null : Number(v); };
   var nbsp = function (s) { return String(s).replace(/art\. /g, 'art.\u00a0').replace(/ c\.c\./g, '\u00a0c.c.'); };
@@ -11,7 +12,7 @@
   var V = DATI.verificatoIl;
 
   var FONTI = {
-    coeff: 'Coefficienti: ' + DATI.usufrutto.fonte + '. Saggio fiscale 2,5% (minimo di legge: art. 102 c. 3 e art. 50 D.Lgs 123/2025); tasso legale 2026 1,60% (DM MEF 10/12/2025). Verifica del ' + V + '.',
+    coeff: 'Coefficienti: ' + DATI.usufrutto.fonte + '. Saggio fiscale 3,40%: tasso legale 2027 (DM MEF 14/12/2026, GU n. 291 del 15/12/2026), sopra il minimo di legge del 2,5% (art. 102 c. 3 e art. 50 D.Lgs 123/2025). Verifica del ' + DATI.usufrutto.verificatoIl + '.',
     cc: 'Codice civile, testo vigente su Normattiva, verificato il ' + V + '; L. 55/2024 non pertinente (riguarda le professioni pedagogiche).',
     imp: 'Aliquote e franchigie: ' + DATI.imposta.fonte + '. Verifica del ' + V + '.',
     cat: 'Ipotecaria 2% e catastale 1%, minimo 200 € ciascuna, prima casa 200 € fissi: D.Lgs 123/2025 Allegato 2 e art. 79 (già D.Lgs 347/1990). Valore catastale: ' + DATI.valoreCatastale.fonte + '. Verifica del ' + V + '.'
@@ -20,15 +21,15 @@
   $('src-imp').textContent = FONTI.imp;
   $('src-cat').textContent = FONTI.cat;
 
-  var AVV_USU = '<p class="avviso"><strong>Valido fino al 31/12/2026.</strong> ' + esc(DATI.usufrutto.avviso) + '</p>';
-  var CHIUSURA = function (extra) {
+  var AVV_USU = '<p class="avviso"><strong>Valido dal 1/1/2027.</strong> ' + esc(DATI.usufrutto.avviso) + '</p>';
+  var CHIUSURA = function (extra, verifica) {
     return '<h2>Avvertenze</h2><ul class="list">' + (extra || '') +
       '<li>Calcolo indicativo: non è un parere legale o fiscale. Per la pratica serve un professionista (notaio).</li>' +
       '<li>La dichiarazione di successione è un adempimento separato; dal 2025 l’imposta si autoliquida nella dichiarazione.</li></ul>' +
       '<div class="actions no-print"><button type="button" class="btn btn-primary js-stampa">Stampa o salva in PDF</button></div>' +
       '<div class="actions cta-pair no-print"><a class="btn btn-primary" href="https://cal.com/marco-giuliato-rhqsn0/valutazione-riservata" target="_top" rel="noopener">Chiedi una valutazione riservata</a>' +
       '<a class="btn btn-outline" href="https://wa.me/390444525447?text=Buongiorno%2C%20ho%20usato%20lo%20strumento%20%C2%ABPacchetto%20eredit%C3%A0%C2%BB%20sul%20vostro%20sito%20e%20vorrei%20parlarne." target="_top" rel="noopener">Scrivici su WhatsApp</a></div>' +
-      '<p class="print-only sheet-note">Stampato il ' + oggi + ' · Utility Giuliato&amp;Battistin «Eredità e nuda proprietà» · dati verificati il ' + V + ' · ' + esc(location.href.split('#')[0]) + '</p>';
+      '<p class="print-only sheet-note">Stampato il ' + oggi + ' · Utility Giuliato&amp;Battistin «Eredità e nuda proprietà» · dati verificati il ' + (verifica || V) + ' · ' + esc(location.href.split('#')[0]) + '</p>';
   };
   function mostra(sec, html) {
     sec.innerHTML = html; sec.hidden = false;
@@ -75,18 +76,18 @@
     var r = ter ? Motore.usufruttoTermine(val, anni, eta) : Motore.usufruttoVitalizio(val, eta);
     if (r.errore) return errore('e-usu', r.errore);
     var h = [AVV_USU, '<p class="kicker">Valore fiscale</p><div class="split">',
-      '<div><span class="sheet-note">Usufrutto ' + (ter ? 'a termine, ' + r.anni + ' anni' : 'vitalizio') + '</span><span class="big">' + eur(r.usufrutto) + '</span><span class="sheet-note">' + pct(r.percentuale) + ' della piena proprietà</span></div>',
-      '<div><span class="sheet-note">Nuda proprietà</span><span class="big">' + eur(r.nuda) + '</span><span class="sheet-note">' + pct(1 - r.percentuale) + ' della piena proprietà</span></div></div>',
+      '<div><span class="sheet-note">Usufrutto ' + (ter ? 'a termine, ' + r.anni + ' anni' : 'vitalizio') + '</span><span class="big">' + eur(r.usufrutto) + '</span><span class="sheet-note">' + pct(r.percentuale, 2) + ' della piena proprietà</span></div>',
+      '<div><span class="sheet-note">Nuda proprietà</span><span class="big">' + eur(r.nuda) + '</span><span class="sheet-note">' + pct(1 - r.percentuale, 2) + ' della piena proprietà</span></div></div>',
       '<h2>Come si arriva al numero</h2><div class="tbl-wrap"><table><tbody>',
       '<tr><td>Valore della piena proprietà</td><td>' + eur(r.piena) + '</td></tr>',
-      '<tr><td>Saggio fiscale<small>Tasso legale 2026 1,60%, sotto il minimo di legge: si applica 2,5%</small></td><td>' + pct(r.saggio) + '</td></tr>',
+      '<tr><td>Saggio fiscale<small>Tasso legale 2027 3,40%, sopra il minimo di legge del 2,5%</small></td><td>' + dec(r.saggio * 100) + '%</td></tr>',
       '<tr><td>Annualità (piena proprietà × saggio)</td><td>' + eur(r.annualita) + '</td></tr>'];
     if (ter) {
-      h.push('<tr><td>Valore attuale di ' + r.anni + ' annualità al 2,5% (rendita posticipata)</td><td>' + eur(r.usufrutto) + '</td></tr>');
+      h.push('<tr><td>Valore attuale di ' + r.anni + ' annualità al 3,40% (rendita posticipata)</td><td>' + eur(r.usufrutto) + '</td></tr>');
       if (r.limiteVitalizio !== null) h.push('<tr><td>Limite: usufrutto vitalizio all’età indicata</td><td>' + eur(r.limiteVitalizio) + '</td></tr>');
-    } else h.push('<tr><td>Coefficiente per età ' + esc(r.fascia) + ' anni</td><td>' + r.coefficiente + '</td></tr><tr class="strong"><td>Usufrutto (annualità × coefficiente)</td><td>' + eur(r.usufrutto) + '</td></tr>');
+    } else h.push('<tr><td>Coefficiente per età ' + esc(r.fascia) + ' anni</td><td>' + dec(r.coefficiente) + '</td></tr><tr class="strong"><td>Usufrutto (annualità × coefficiente)</td><td>' + eur(r.usufrutto) + '</td></tr>');
     h.push('</tbody></table></div><p class="sheet-note">' + esc(FONTI.coeff) + '</p>');
-    mostra($('r-usu'), h.join('') + CHIUSURA('<li>È il valore ai fini delle imposte (registro, successione, donazione). Il prezzo di mercato della nuda proprietà può essere diverso: dipende dall’immobile e dalla trattativa.</li><li>Usufrutto congiuntivo a più persone e usufrutto a favore di società: non calcolati.</li>'));
+    mostra($('r-usu'), h.join('') + CHIUSURA('<li>È il valore ai fini delle imposte (registro, successione, donazione). Il prezzo di mercato della nuda proprietà può essere diverso: dipende dall’immobile e dalla trattativa.</li><li>Usufrutto congiuntivo a più persone e usufrutto a favore di società: non calcolati.</li>', DATI.usufrutto.verificatoIl));
   });
 
   // ---------- 2. quote ----------
@@ -130,7 +131,7 @@
         if (a.errore) h.push('<p class="sheet-note">' + esc(a.errore) + '</p>');
         else {
           h.push('<h2>Diritto di abitazione del coniuge</h2><div class="tbl-wrap"><table><tbody>');
-          h.push('<tr class="strong"><td>Valore del diritto (casa × 2,5% × coefficiente ' + a.coefficiente + ')</td><td>' + eur(a.valore) + '</td></tr>');
+          h.push('<tr class="strong"><td>Valore del diritto (casa × 3,40% × coefficiente ' + dec(a.coefficiente) + ')</td><td>' + eur(a.valore) + '</td></tr>');
           h.push('<tr><td>Grava sulla disponibile</td><td>' + eur(a.gravaSu.disponibile) + '</td></tr>');
           if (a.gravaSu.coniuge) h.push('<tr><td>Grava sulla riserva del coniuge</td><td>' + eur(a.gravaSu.coniuge) + '</td></tr>');
           if (a.gravaSu.figli) h.push('<tr><td>Grava sulla riserva dei figli</td><td>' + eur(a.gravaSu.figli) + '</td></tr>');

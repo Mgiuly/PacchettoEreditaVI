@@ -1,10 +1,10 @@
 # Eredità e nuda proprietà — Utility Giuliato&Battistin (Progetto 4)
 
-File unico autonomo `pacchetto-eredita.html`. Il calcolo avviene tutto nel browser e nessun dato viene trasmesso: niente moduli di contatto, nessuna richiesta di rete, l'unica risorsa esterna è Google Fonts. Lingua: italiano. Dati verificati il **27/12/2026**.
+File unico autonomo `pacchetto-eredita.html`. Il calcolo avviene tutto nel browser e nessun dato viene trasmesso: niente moduli di contatto, nessuna richiesta di rete, l'unica risorsa esterna è Google Fonts. Lingua: italiano. Dati verificati il **27/12/2026**; usufrutto e coefficienti il **31/12/2026**.
 
 ## Moduli
 
-1. **Usufrutto e nuda proprietà.** Valore fiscale dell'usufrutto vitalizio o a termine e della nuda proprietà. Saggio al 2,5% (minimo di legge, con tasso legale 2026 all'1,60%) e prospetto dei coefficienti per il 2026.
+1. **Usufrutto e nuda proprietà.** Valore fiscale dell'usufrutto vitalizio o a termine e della nuda proprietà. Saggio al 3,40% (tasso legale 2027, sopra il minimo di legge del 2,5%) e prospetto dei coefficienti per il 2027.
 2. **Quote ereditarie**, in due sotto-schede:
    - **Riserva e disponibile** (artt. 536–556 c.c.), con riunione fittizia delle donazioni e diritto di abitazione del coniuge;
    - **Senza testamento** (artt. 565–586 c.c.).
@@ -14,7 +14,7 @@ File unico autonomo `pacchetto-eredita.html`. Il calcolo avviene tutto nel brows
 
 ## Avviso di validità
 
-Il prospetto dei coefficienti in uso vale per atti e successioni **fino al 31/12/2026**. Dal 1/1/2027 il tasso legale è 3,40% (DM MEF 14/12/2026). Il nuovo prospetto non era ancora pubblicato in Gazzetta Ufficiale al 27/12/2026: all'uscita del decreto vanno aggiornati `DATI.usufrutto` in `src/dati.js`, i test e l'avviso. La pagina lo dichiara in testa ai risultati del modulo 1.
+Il prospetto dei coefficienti in uso vale per atti e successioni **dal 1/1/2027**: saggio 3,40% (DM MEF 14/12/2026) e coefficienti del decreto MEF 24/12/2026, pubblicato sul sito del Dipartimento delle Finanze e in corso di pubblicazione in Gazzetta Ufficiale al 31/12/2026. La utility non calcola il regime precedente (2,5%, fino al 31/12/2026), che resta solo nei casi di prova. La pagina lo dichiara in testa ai risultati del modulo 1.
 
 ## Fonti, divergenze e interpretazioni
 
@@ -46,7 +46,7 @@ L'elenco completo, con URL ufficiali e date di verifica, è in **FONTI.md**. In 
 | `src/ui.js` | Interfaccia, stampa, altezza per l'iframe |
 | `src/pagina.html`, `src/stile-base.css`, `src/stile.css` | Pagina; foglio comune copiato da `02-vendere-o-affittare`, più le regole della utility |
 | `build.mjs` | Genera il file unico e blocca riferimenti esterni, trasmissioni di dati e la frase «valutazione gratuita» |
-| `tests/casi.mjs` | 67 casi di accettazione con valori calcolati a mano |
+| `tests/casi.mjs` | 98 casi di accettazione con valori calcolati a mano: 67 originali (usufrutto e abitazione sul regime 2026) e 31 sul regime 2027 |
 | `verifica/render.mjs` | Chrome senza finestra: compila i moduli, salva schermate (1280 e 390 px), PDF di stampa, prova iframe |
 
 ```
@@ -72,4 +72,4 @@ In un iframe la pagina aggiunge la classe `embedded` su `<html>`, che nasconde i
 
 Pubblicato su GitHub (`Mgiuly/PacchettoEreditaVI`, repository pubblico) con approvazione di Marco del 27/12/2026. La pagina si serve con `https://rawcdn.githack.com/Mgiuly/PacchettoEreditaVI/<hash completo del commit>/pacchetto-eredita.html`, sempre con l'hash e mai con il nome del ramo. A ogni nuovo commit cambia l'indirizzo: va aggiornato lo `src` dell'iframe nella pagina del sito che incorpora l'utility.
 
-Aggiornamento atteso: quando esce in Gazzetta il decreto 2027 dei coefficienti di usufrutto, aggiornare `DATI.usufrutto`, i test e l'avviso in pagina.
+Aggiornamento atteso: quando il decreto MEF 24/12/2026 esce in Gazzetta, aggiungere numero e data a `DATI.usufrutto` (fonte e avviso) e a FONTI.md §1.3.
